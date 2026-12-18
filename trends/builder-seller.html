@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 時代，組織只會搶兩種人｜Ginger Lin 林逸蓁</title>
+<meta name="description" content="Cloudflare 營收創新高，卻裁掉兩成人力。從經營層幕僚的視角，看 AI 時代組織真正搶的兩種人，以及你的資歷正在往哪一邊累積。">
+<meta property="og:title" content="AI 時代，組織只會搶兩種人">
+<meta property="og:description" content="不是會用 AI 的人，而是 Builder 和 Seller。">
+<meta property="og:image" content="https://ginger.elites888.com/trends/img/cover-i.jpg">
+<style>
+  :root{--bg:#111111;--bg2:#181818;--ink:#F2EEE6;--mute:#A8A39A;--line:#2C2B29;--accent:#C8A464}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:"Microsoft JhengHei","微軟正黑體","PingFang TC","Heiti TC",sans-serif;font-size:17px;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .nw{display:inline-block;white-space:nowrap}
+  h1,h2,h3{font-weight:700;line-height:1.45;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+  p,li{text-wrap:pretty}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .bar{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-size:18px;font-weight:700;letter-spacing:.04em}
+  .brand span{color:var(--mute);font-weight:400;margin-left:6px}
+  nav{display:flex;gap:28px;font-size:15px;color:var(--mute)}
+  nav a:hover,nav a.on{color:var(--ink)}
+  @media (max-width:760px){nav{gap:18px;font-size:14px}nav .hide-m{display:none}}
+
+  .article{max-width:680px;margin:0 auto;padding:64px 24px 96px}
+  .crumb{font-size:14px;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:16px}
+  .crumb a:hover{text-decoration:underline}
+  h1{font-size:36px;margin-bottom:16px}
+  .sub{font-size:19px;color:var(--ink);margin-bottom:20px}
+  .hero-img{display:block;width:100%;height:auto;border-radius:4px;margin:-8px 0 40px}
+  .meta{font-size:14px;color:var(--mute);padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:40px}
+  @media (max-width:640px){h1{font-size:27px}.sub{font-size:17px}.article{padding-top:40px}}
+
+  .article p{margin-bottom:22px;color:#D9D4CB}
+  .article h2{font-size:24px;margin:56px 0 20px;color:var(--ink)}
+  .article h3{font-size:18px;margin:36px 0 10px;color:var(--accent)}
+  @media (max-width:640px){.article h2{font-size:21px;margin-top:44px}}
+  .lead-q{font-size:21px;font-weight:700;color:var(--ink)!important;border-left:3px solid var(--accent);padding-left:18px;margin:32px 0!important;line-height:1.7}
+  @media (max-width:640px){.lead-q{font-size:19px}}
+
+  .roles{list-style:none;margin:8px 0 28px;border-top:1px solid var(--line)}
+  .roles li{padding:18px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:16px}
+  .roles b{display:block;color:var(--accent);font-size:17px;margin-bottom:4px}
+  .roles .dim b{color:var(--mute)}
+
+  .qs{list-style:none;counter-reset:q;margin:8px 0 28px}
+  .qs li{counter-increment:q;position:relative;padding:14px 0 14px 40px;border-bottom:1px solid var(--line);color:var(--ink)}
+  .qs li::before{content:counter(q);position:absolute;left:0;top:14px;width:26px;height:26px;border:1px solid var(--accent);border-radius:50%;color:var(--accent);font-size:14px;font-weight:700;text-align:center;line-height:24px}
+
+  .cta{margin-top:64px;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+  .cta p{color:#D9D4CB;margin-bottom:24px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;background:var(--accent);color:#111;font-size:15px;font-weight:700;letter-spacing:.06em;transition:opacity .2s}
+  .btn:hover{opacity:.85}
+
+  .refs{margin-top:48px;font-size:13px;color:var(--mute);line-height:1.9}
+  .refs b{display:block;color:var(--mute);margin-bottom:6px}
+  .refs a{text-decoration:underline;text-underline-offset:3px}
+  .back{display:inline-block;margin-top:40px;color:var(--accent);font-size:15px;font-weight:700}
+
+  footer{padding:48px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+  .foot{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .company{max-width:1040px;margin:12px auto 0;padding:0 24px;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a href="/" class="brand">Ginger Lin<span>林逸蓁</span></a>
+    <nav>
+      <a href="/#about" class="hide-m">關於</a>
+      <a href="/#book" class="hide-m">新書</a>
+      <a href="/trends/" class="on">AI 職場趨勢</a>
+      <a href="/#work" class="hide-m">合作</a>
+      <a href="/#resources" class="hide-m">免費資源</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <p class="crumb"><a href="/trends/">AI 職場趨勢</a>｜幕僚觀察</p>
+  <h1><span class="nw">AI 時代，</span><span class="nw">組織只會搶兩種人</span></h1>
+  <p class="sub">不是會用 AI 的人，<span class="nw">而是 Builder 和 Seller。</span></p>
+  <p class="meta">Ginger Lin 林逸蓁｜2026.12</p>
+  <img class="hero-img" src="/trends/img/cover-i.jpg" alt="攤開的筆記本、一支筆和一杯黑咖啡" width="1600" height="900">
+
+  <p>之前看到 Cloudflare 一次裁掉約 1,100 人，大約是全公司的兩成，我的第一個反應，是先去看他們的財報。</p>
+  <p>那一季，它的營收還創了新高。但再往下看，毛利率下滑，營業虧損也比去年擴大。</p>
+  <p>營收在成長，成本壓力也在變大。在幕僚的位置待久了，我知道這種時候，公司不只是在省人事成本，更是在重新定義「需要什麼樣的人」。</p>
+  <p>執行長 Matthew Prince 把公司裡的工作分成三種：Builder（把東西做出來的人）、Seller（讓價值被買單的人）、Measurer（記錄、追蹤與協調的人）。他認為，AI 會先取代 Measurer，Builder 和 Seller 則會留下來。</p>
+  <h2>Ginger 觀察</h2>
+  <p>在過去，人才配置的決策桌上討論的是：<br>「這個人，適合放在哪裡？」</p>
+  <p>AI 時代，議題變成：</p>
+  <p class="lead-q">「在一個難以預測的時代，<br>這個人還能創造穩定的成果嗎？」</p>
+  <p>我的判斷是：未來組織真正需要的人，會越來越集中在兩種角色。</p>
+  <ul class="roles">
+    <li><b>Builder｜把想法變成結果的人</b>不一定是工程師。能把流程、產品、方案、服務真正做出來的人，都是 Builder。</li>
+    <li><b>Seller｜讓價值被理解、被買單的人</b>不只是業務。能讓主管同意提案、讓客戶願意信任、讓團隊願意跟上的人，都是 Seller。</li>
+    <li class="dim"><b>Measurer｜記錄、追蹤與協調的人</b>這些工作不會消失，只是越來越多會由 AI 完成。</li>
+  </ul>
+
+  <h2>為什麼 Measurer 是資歷，<span class="nw">Builder 和 Seller 是資產</span></h2>
+  <p class="lead-q">資歷，證明你做過什麼；<br>資產，決定你未來還能持續創造什麼。</p>
+  <p>Measurer 的價值綁在某個流程、某套系統、某個部門裡。流程一換、<span class="nw">系統一升級，</span>價值就跟著縮水，這是典型的資歷。</p>
+  <p>Builder 和 Seller 不一樣。把事情做出來的判斷力、讓人願意相信你的說服力，換一個環境依然成立。這才是資產。</p>
+
+  <h2>創業，<span class="nw">更需要這兩種能力</span></h2>
+  <p>你可能會說：「我不打算待在組織裡，一個人也能開公司。」</p>
+  <p>沒錯。但一人公司更需要這兩種能力。產品要自己做出來，客戶要自己說服，沒有人幫你分工。AI 可以替你記錄、整理、追進度，但做不出你的判斷，也無法替你建立信任。</p>
+
+  <h2>一人也能開公司，<span class="nw">風險在哪裡？</span></h2>
+  <p>AI 讓開公司的門檻變得很低。網站、文案、簡報，一個人都做得出來。<br>但門檻變低，也代表競爭的人變多了。</p>
+  <p>最近一支談 AI 時代職涯迷思的影片，點出一個我很認同的重點：當產出的成本趨近於零，讓人信任你的難度反而更高。</p>
+  <p>一人公司最常遇到的風險，往往不是做不出東西，而是：</p>
+  <ul class="roles">
+    <li><b>沒有人買單</b>產品做出來了，卻還沒累積足夠的信任，讓人願意付錢。</li>
+    <li><b>沒有人分擔</b>每件事都得自己來，很容易變成一份停不下來、也沒有人幫你把關的工作。</li>
+    <li><b>收入不穩定</b>少了固定薪水，每個月都得<span class="nw">重新證明自己一次。</span></li>
+  </ul>
+  <p>所以那支影片也提醒，成為超級個體，不等於要立刻離職創業。</p>
+  <p>我想補上另一個角度：問題從來不是「留下或離開」，因為這是多種變因產生的結果。</p>
+  <p class="lead-q">從源頭來看，真正該管理的是：<br>你的時間，正配置在哪裡。</p>
+
+  <h2>真正的把資歷變資產</h2>
+  <p>真正的把資歷變資產，是一種能力：把你的資歷，轉化到不同平台、不同職務，都還能持續創造價值。</p>
+  <p>這個能力，剛好包含了 Builder 和 Seller：</p>
+  <ul class="roles">
+    <li><b>Builder｜把經驗變成作品</b>把你這些年的做法，整理成一份懶人包、一套流程或一個工具，<span class="nw">讓經驗不再只存在</span><span class="nw">你的腦袋裡。</span></li>
+    <li><b>Seller｜讓作品找到需要的人</b>讓更多人用上你的經驗、因此受惠。你也不必一次次重複同樣的工作，省下的時間，就能拿去累積下一份資產。</li>
+  </ul>
+
+  <h2>你這些年的資歷，<span class="nw">正在往哪一邊累積？</span></h2>
+  <p>花一分鐘，回答這三個問題：</p>
+  <ol class="qs">
+    <li>拿掉報表和會議紀錄，你這個月做出了什麼結果？</li>
+    <li>最近一次，有人因為你而同意、買單或改變決定，是什麼時候？</li>
+    <li>你每週花最多時間的那件工作，AI 能不能在一小時內做完？</li>
+  </ol>
+
+  <div class="cta">
+    <p>如果有一題答不太出來，<br>正好是開始盤點的時候。<br><br>想在 90 天，<span class="nw">把自己的資歷變資產嗎？</span><br>點選以下按鈕了解更多。</p>
+    <a class="btn" href="https://workshop.elites888.com/">了解實戰工作坊</a>
+  </div>
+
+  <div class="refs">
+    <b>參考資料</b>
+    <a href="https://www.cloudflare.com/press-releases/2026/cloudflare-announces-first-quarter-2026-financial-results/" target="_blank" rel="noopener">Cloudflare：2026 年第一季財報新聞稿（2026.05.07）</a><br>
+    <a href="https://techcrunch.com/2026/05/08/cloudflare-says-ai-made-1100-jobs-obsolete-even-as-revenue-hit-a-record-high/" target="_blank" rel="noopener">TechCrunch：Cloudflare says AI made 1,100 jobs obsolete（2026.05.08）</a><br>
+    <a href="https://thenextweb.com/news/cloudflare-builders-sellers-measurers-engineering-surge-ai-layoffs" target="_blank" rel="noopener">The Next Web：Cloudflare 的 Builders、Sellers、Measurers（2026.06.27）</a>
+    <br>封面照片：Priscilla Du Preez／Unsplash
+    <!-- 影片出處待補 -->
+  </div>
+
+  <a class="back" href="/trends/">← 更多 AI 職場趨勢</a>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Ginger Lin 林逸蓁</span>
+    <span>LINE：@elites888</span>
+  </div>
+  <div class="company">本網站及「職感菁英學院」品牌由<span class="nw">職感設計顧問有限公司經營。</span></div>
+</footer>
+
+</body>
+</html>

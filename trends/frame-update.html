@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iOS 都會固定更新，你的認知框架呢？｜Ginger Lin 林逸蓁</title>
+<meta name="description" content="我原本對大健康產業有很深的成見，直到走進現場、靠近做出成果的人。五人平均理論提醒我們：你最常接觸的人，正在替你定義什麼是「正常」。">
+<meta property="og:title" content="iOS 都會固定更新，你的認知框架呢？">
+<meta property="og:description" content="五人平均理論，與一次被打破的認知">
+<meta property="og:image" content="https://ginger.elites888.com/trends/img/cover-l.jpg">
+<style>
+  :root{--bg:#111111;--bg2:#181818;--ink:#F2EEE6;--mute:#A8A39A;--line:#2C2B29;--accent:#C8A464}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:"Microsoft JhengHei","微軟正黑體","PingFang TC","Heiti TC",sans-serif;font-size:17px;line-height:1.95;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .nw{display:inline-block;white-space:nowrap}
+  h1,h2,h3{font-weight:700;line-height:1.45;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+  p,li{text-wrap:pretty}
+
+  header{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .bar{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-size:18px;font-weight:700;letter-spacing:.04em}
+  .brand span{color:var(--mute);font-weight:400;margin-left:6px}
+  nav{display:flex;gap:28px;font-size:15px;color:var(--mute)}
+  nav a:hover,nav a.on{color:var(--ink)}
+  @media (max-width:760px){nav{gap:18px;font-size:14px}nav .hide-m{display:none}}
+
+  .article{max-width:680px;margin:0 auto;padding:64px 24px 96px}
+  .crumb{font-size:14px;color:var(--accent);font-weight:700;letter-spacing:.06em;margin-bottom:16px}
+  .crumb a:hover{text-decoration:underline}
+  h1{font-size:36px;margin-bottom:16px}
+  .sub{font-size:19px;color:var(--ink);margin-bottom:20px}
+  .hero-img{display:block;width:100%;height:auto;border-radius:4px;margin:-8px 0 40px}
+  .meta{font-size:14px;color:var(--mute);padding-bottom:32px;border-bottom:1px solid var(--line);margin-bottom:40px}
+  @media (max-width:640px){h1{font-size:27px}.sub{font-size:17px}.article{padding-top:40px}}
+
+  .article p{margin-bottom:22px;color:#D9D4CB}
+  .article h2{font-size:24px;margin:56px 0 20px;color:var(--ink)}
+  .article h3{font-size:18px;margin:36px 0 10px;color:var(--accent)}
+  @media (max-width:640px){.article h2{font-size:21px;margin-top:44px}}
+  .lead-q{font-size:21px;font-weight:700;color:var(--ink)!important;border-left:3px solid var(--accent);padding-left:18px;margin:32px 0!important;line-height:1.7}
+  @media (max-width:640px){.lead-q{font-size:19px}}
+
+  .roles{list-style:none;margin:8px 0 28px;border-top:1px solid var(--line)}
+  .roles li{padding:18px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:16px}
+  .roles b{display:block;color:var(--accent);font-size:17px;margin-bottom:4px}
+  .roles .dim b{color:var(--mute)}
+
+  .qs{list-style:none;counter-reset:q;margin:8px 0 28px}
+  .qs li{counter-increment:q;position:relative;padding:14px 0 14px 40px;border-bottom:1px solid var(--line);color:var(--ink)}
+  .qs li::before{content:counter(q);position:absolute;left:0;top:14px;width:26px;height:26px;border:1px solid var(--accent);border-radius:50%;color:var(--accent);font-size:14px;font-weight:700;text-align:center;line-height:24px}
+
+  .cta{margin-top:64px;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+  .cta p{color:#D9D4CB;margin-bottom:24px}
+  .btn{display:inline-block;padding:14px 30px;border-radius:999px;background:var(--accent);color:#111;font-size:15px;font-weight:700;letter-spacing:.06em;transition:opacity .2s}
+  .btn:hover{opacity:.85}
+
+  .refs{margin-top:48px;font-size:13px;color:var(--mute);line-height:1.9}
+  .refs b{display:block;color:var(--mute);margin-bottom:6px}
+  .refs a{text-decoration:underline;text-underline-offset:3px}
+  .back{display:inline-block;margin-top:40px;color:var(--accent);font-size:15px;font-weight:700}
+
+  footer{padding:48px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+  .foot{max-width:1040px;margin:0 auto;padding:0 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .company{max-width:1040px;margin:12px auto 0;padding:0 24px;font-size:13px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a href="/" class="brand">Ginger Lin<span>林逸蓁</span></a>
+    <nav>
+      <a href="/#about" class="hide-m">關於</a>
+      <a href="/#book" class="hide-m">新書</a>
+      <a href="/trends/" class="on">AI 職場趨勢</a>
+      <a href="/#work" class="hide-m">合作</a>
+      <a href="/#resources" class="hide-m">免費資源</a>
+    </nav>
+  </div>
+</header>
+
+<main class="article">
+  <p class="crumb"><a href="/trends/">AI 職場趨勢</a>｜幕僚觀察</p>
+  <h1><span class="nw">iOS 都會固定更新，</span><span class="nw">你的認知框架呢？</span></h1>
+  <p class="sub">五人平均理論，<span class="nw">與一次被打破的認知</span></p>
+  <p class="meta">Ginger Lin 林逸蓁｜2026.12</p>
+  <img class="hero-img" src="/trends/img/cover-l.jpg" alt="攤開的書與一杯咖啡" width="1600" height="900">
+
+  <p>2025 年初，因為家人的健康，我陪著媽媽走進大健康產業。</p>
+  <p>老實說，聽到「直銷」兩個字，我的第一個反應是往後退一步。</p>
+  <p>腦中浮現的畫面很具體：為了賺錢不擇手段地拉人、硬推銷、叫人囤貨，再加上一種莫名其妙的正向思考，過度的正能量，好像只要相信，就一定會成功。</p>
+  <p>我身邊沒有人會鼓勵我做這件事。我自己，也不太相信。</p>
+
+  <h2>我沒有急著下結論</h2>
+  <p>在經營層身邊待了 20 多年，我養成一個習慣：別人告訴我「這條路走不通」，我會先問，他當時用了什麼方法？走到哪一步？是根據什麼得出這個結論？</p>
+  <p>所以我沒有急著相信台上的成功故事，也沒有把場外的勸退直接當成答案。我靠近那些已經做出穩定成果的人，看他們做了什麼、又刻意不做什麼；也回頭去了解，那些中途離開的人卡在哪裡。</p>
+  <p>結果，和我原本想的不一樣。</p>
+  <p>讓我改觀的，不是誰賺了多少，而是他們做事的方式。</p>
+  <p>他們手上有一套驗證了 20 年的手冊，從怎麼開發、怎麼第一次分享、怎麼跟進，到怎麼追蹤，每一步都寫得清清楚楚。新人不用靠天分，也不用靠一張嘴，照著步驟走，再從每一次結果裡修正。</p>
+  <p>長期有成果的人，重心從來不在硬賣產品。他們先讓對方自己體驗、自己看見變化；建立流程、累積信任；再把自己的做法整理成團隊可以學、可以複製的系統。</p>
+  <p>態度也讓我意外。有人把被拒絕當成市場回饋，一次又一次照樣往前；有人願意放下原本的身分與光環，重新學怎麼開口；也有人不急著糾正我，而是先弄懂我卡在哪裡，再陪我往前一步。</p>
+  <p>我原本以為的「過度正能量」，靠近之後才看清楚，那其實是一種紀律：不讓一次拒絕，決定下一步。</p>
+  <p class="lead-q"><span class="nw">「他沒有走通」</span><br><span class="nw">與「這條路不可能走通」，</span><br>是兩個完全不同的命題。</p>
+
+  <h2>本業的能力，<span class="nw">在新的場域發光</span></h2>
+  <p>一開始，被拒絕不是一次，是一次又一次。腦中有個聲音一直問我：領固定薪水，週末還能休息，幹嘛這麼辛苦？</p>
+  <p>但我留了下來，也發現那些我以為零散的累積，開始一一派上用場：</p>
+  <ul class="roles">
+    <li><b>幕僚的結構化思維</b>在一片感性的銷售場域裡，我看得見背後的邏輯骨架，也會同時比較成功與失敗的路徑，而不是只看台上最亮的那一個人。</li>
+    <li><b>NLP 與高單價成交的訓練</b>讓我在每一次禮貌的婉拒裡，讀到真正的原因。很多時候，卡住對方的不是產品，而是我們這些分享者的限制性思維：還沒開口，就先預設了一大堆立場。反推回去，其實是不敢再次面對拒絕。</li>
+    <li><b>肚皮舞磨出來的肢體表達</b>面對陌生人與不同場合，我更能穩住自己，自然地分享。</li>
+  </ul>
+
+  <h2>新場域學到的，<span class="nw">再帶回本業</span></h2>
+  <p>更大的收穫，是反過來的那一段。</p>
+  <p>在一個沒有職稱保護的真實市場裡，沒有人給你方向，你得自己決定下一步，並為結果 100% 負責。這讓我回到辦公室時，看事情的角度變了：老闆交辦一件事，我會先想他背後真正要達成的是什麼，而不是只把它做完。</p>
+  <p>那本 20 年的手冊，也讓我重新思考人才培育。把頂尖的人怎麼做、怎麼判斷整理出來，讓更多人能學會，這套「複製系統」的思路，後來成了我在本業推動人才培育時的核心。</p>
+  <p>還有被拒絕之後的復盤：不再糾結「為什麼沒成功」，而是問「這次學到什麼、下次怎麼調整」。帶回提案、跨部門溝通與團隊合作，我讀懂回饋的速度快了很多。</p>
+
+  <h2>Ginger 觀察</h2>
+  <p>商業培訓圈常說「五人平均理論」：你最常接觸的五個人，會影響你的收入、思維，甚至對未來的想像。</p>
+  <p class="lead-q">你最常接觸的五個人，<br>正在替你定價。</p>
+  <p>今天這五個人，也不只是同事與親友。你每天追蹤的 YouTuber、Podcaster、常滑到的意見領袖，都在悄悄調整你的平均值。</p>
+  <p>我想補上一個比較少人談的角度：<span class="nw">這五個人，</span>也在替你定義你的「認知框架」。而這個框架，影響了你的人生。</p>
+  <p>就像小時候，我們都聽過「努力才會成功」。所以看到那些好像沒怎麼努力就成功的人，你會覺得他只是運氣好。</p>
+  <p>事實上，他可能只是在我們沒看見的地方努力；或是他比我們更有方法、有策略，選到了適合自己發展的地方。</p>
+
+  <h2>每個產業都在進化，<span class="nw">標籤卻還停在十年前</span></h2>
+  <p>真正理解這個模式之後，我發現它想突破的，其實是兩種限制：一個人的人脈圈，和每個人一天只有 24 小時。</p>
+  <p>有趣的是，網紅直播、團媽團購，用的也是類似的邏輯：靠信任與推薦，讓產品被更多人看見。但大眾接受後者，卻對前者保持距離。</p>
+  <p>差別不在模式，而在我們腦中的那張舊地圖。</p>
+  <p>這件事不只發生在大健康產業。業務、客服、行政，甚至「上班」本身，都在被 AI 重新定義。如果你對一個產業、一個職務的看法，還停在你上一次認真了解它的那一年，那你看見的，可能早就不是它現在的樣子。</p>
+  <p class="lead-q">過去的經驗不需要倒掉，<br>但裝經驗的容器，需要換大一點。</p>
+
+  <h2>換框架，<span class="nw">不必先換人生</span></h2>
+  <p>我不是要你加入哪一個產業。我想邀請你做的，是讓自己的框架定期更新：</p>
+  <ul class="roles">
+    <li><b>看看身邊最常相處的五個人</b>列出這個月接觸最頻繁的五個人、帳號或社群。你每天輸入大腦裡的訊息，都會存在你的潛意識，影響著你的判斷跟選擇。他們談論最多的是機會，還是抱怨？</li>
+    <li><b>追問結論的來源</b>下次聽到「那個行業不好做」，先問：他用了什麼方法、走到哪一步？然後再去找一個相反的案例，做差異比對。比如身邊的人說做那件事不會成功，你就去找已經做成功的人，比較兩者的差別在哪裡。把別人的結論，和事實分開。</li>
+    <li><b>走進一次現場</b>就像看到 Google 上的餐廳評論，與其只看別人怎麼說，不如帶著「就算踩坑，也算買到經驗」的實驗精神，親自去試一次。日式管理講「現場、現物、現實」，一手資訊，永遠比轉述更接近真相。</li>
+  </ul>
+
+  <h2>你的框架，<span class="nw">最後一次更新是什麼時候？</span></h2>
+  <p>花一分鐘，回答這三個問題：</p>
+  <ol class="qs">
+    <li>有沒有一個產業或職務，你一聽到就想拒絕，卻從來沒有真正了解過？</li>
+    <li>你最常接觸的五個人裡，有誰正在做你想做的事？</li>
+    <li>你現在對自己的判斷，有多少是親眼看見的，有多少是聽來的？</li>
+  </ol>
+
+  <div class="cta">
+    <p>如果有一題讓你停頓了一下，<br>正好是開始盤點的時候。<br><br>想在 90 天，<span class="nw">把自己的資歷變資產嗎？</span><br>點選以下按鈕了解更多。</p>
+    <a class="btn" href="https://workshop.elites888.com/">了解實戰工作坊</a>
+  </div>
+
+  <div class="refs">
+    <b>延伸閱讀</b>
+    《把資歷變資產》第五章〈認知資產〉、第八章〈環境資產〉<br>
+    封面照片：LILARTSY／Unsplash
+  </div>
+
+  <a class="back" href="/trends/">← 更多 AI 職場趨勢</a>
+</main>
+
+<footer>
+  <div class="foot">
+    <span>© 2026 Ginger Lin 林逸蓁</span>
+    <span>LINE：@elites888</span>
+  </div>
+  <div class="company">本網站及「職感菁英學院」品牌由<span class="nw">職感設計顧問有限公司經營。</span></div>
+</footer>
+
+</body>
+</html>

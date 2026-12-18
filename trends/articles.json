@@ -1,0 +1,26 @@
+[
+ {
+  "url": "/trends/builder-seller.html",
+  "label": "幕僚觀察 01",
+  "date": "2026.12",
+  "title": "AI 時代，組織只會搶兩種人",
+  "summary": "Cloudflare 營收創新高，卻裁掉兩成人力。AI 時代，組織真正搶的是哪兩種人？你的資歷，又在往哪一邊累積？",
+  "img": "/trends/img/cover-i.jpg"
+ },
+ {
+  "url": "/trends/japan-work.html",
+  "label": "幕僚觀察 02",
+  "date": "2026.12",
+  "title": "一人公司越來越多，競爭更激烈",
+  "summary": "日本非正規雇用、副業與自由工作者一路增加。當一人公司變多，市場的辨識度就會降低，台灣可以借鏡什麼？",
+  "img": "/trends/img/cover-j.jpg"
+ },
+ {
+  "url": "/trends/frame-update.html",
+  "label": "幕僚觀察 03",
+  "date": "2026.12",
+  "title": "iOS 都會固定更新，你的認知框架呢？",
+  "summary": "我曾對大健康產業有很深的成見，直到走進現場、靠近做出成果的人。你最常接觸的五個人，正在定義你的認知框架。",
+  "img": "/trends/img/cover-l.jpg"
+ }
+]
