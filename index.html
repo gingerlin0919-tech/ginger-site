@@ -102,6 +102,18 @@
   .fair-gift{color:var(--mute);margin-bottom:28px}
   @media (max-width:640px){.fair{padding:56px 0}.fair-gift,.fair-sub{font-size:15px}}
 
+  /* trends */
+  .tr{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:44px}
+  .tr a{display:flex;flex-direction:column;height:100%}
+  .tr img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-bottom:18px}
+  .tr .no{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em;margin-bottom:10px}
+  .tr .t{font-size:20px;font-weight:700;line-height:1.5;margin-bottom:10px}
+  .tr .d{color:var(--mute);font-size:15px;line-height:1.8;flex:1}
+  .tr .go{color:var(--accent);font-weight:700;font-size:14px;margin-top:16px}
+  .tr a:hover .t{color:var(--accent)}
+  .tr-more{display:inline-block;margin-top:40px}
+  @media (max-width:860px){.tr{grid-template-columns:1fr;gap:36px}}
+
   /* paths */
   .paths{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}
   .paths h3{font-size:22px;margin-bottom:12px}
@@ -135,6 +147,7 @@
     <nav>
       <a href="#about">關於</a>
       <a href="#book">新書</a>
+      <a href="#trends">AI 職場趨勢</a>
       <a href="#work">合作</a>
       <a href="#resources">免費資源</a>
     </nav>
@@ -241,6 +254,32 @@
       </div>
     </div>
   </section>
+
+  <!-- AI 職場趨勢：文章清單在 /trends/articles.json，首頁自動顯示最新 3 篇 -->
+  <section id="trends" class="eyebrow-free">
+    <div class="wrap">
+      <h2>AI 職場趨勢</h2>
+      <p class="lead">AI 時代，你需要的不是跟著趨勢學 AI，<span class="nw">而是看懂哪些資歷，</span><span class="nw">在任何工作型態下</span><span class="nw">都還能創造價值。</span></p>
+      <ul class="tr" id="tr-list">
+        <li><a href="/trends/builder-seller.html"><img src="/trends/img/cover-i.jpg" alt="" loading="lazy" width="1600" height="900"><span class="no">幕僚觀察 01</span><span class="t">AI 時代，<span class="nw">組織只會搶兩種人</span></span><span class="d">Cloudflare 營收創新高，卻裁掉兩成人力。AI 時代，組織真正搶的是哪兩種人？你的資歷，又在往哪一邊累積？</span><span class="go">閱讀全文 →</span></a></li>
+        <li><a href="/trends/japan-work.html"><img src="/trends/img/cover-j.jpg" alt="" loading="lazy" width="1600" height="900"><span class="no">幕僚觀察 02</span><span class="t">一人公司越來越多，<span class="nw">競爭更激烈</span></span><span class="d">日本非正規雇用、副業與自由工作者一路增加。當一人公司變多，市場的辨識度就會降低，台灣可以借鏡什麼？</span><span class="go">閱讀全文 →</span></a></li>
+        <li><a href="/trends/frame-update.html"><img src="/trends/img/cover-l.jpg" alt="" loading="lazy" width="1600" height="900"><span class="no">幕僚觀察 03</span><span class="t">iOS 都會固定更新，<span class="nw">你的認知框架呢？</span></span><span class="d">我曾對大健康產業有很深的成見，直到走進現場、靠近做出成果的人。你最常接觸的五個人，正在定義你的認知框架。</span><span class="go">閱讀全文 →</span></a></li>
+      </ul>
+      <a class="btn btn-text tr-more" href="/trends/">看所有觀察</a>
+    </div>
+  </section>
+  <script>
+  (function(){
+    var list=document.getElementById('tr-list'); if(!list||!window.fetch) return;
+    fetch('/trends/articles.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(a){
+      if(!a||!a.length) return;
+      var esc=function(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML};var tt=function(t){var i=t.indexOf('，');return i<0?esc(t):'<span class="nw">'+esc(t.slice(0,i+1))+'</span><span class="nw">'+esc(t.slice(i+1))+'</span>'};
+      list.innerHTML=a.slice(-3).map(function(x){
+        return '<li><a href="'+esc(x.url)+'">'+(x.img?'<img src="'+esc(x.img)+'" alt="" loading="lazy" width="1600" height="900">':'')+'<span class="no">'+esc(x.label)+'</span><span class="t">'+tt(x.title)+'</span><span class="d">'+esc(x.summary)+'</span><span class="go">閱讀全文 →</span></a></li>';
+      }).join('');
+    }).catch(function(){});
+  })();
+  </script>
 
   <!-- 合作 -->
   <section id="work" class="alt eyebrow-free">
