@@ -16,6 +16,9 @@ h1,h2,h3,p,ul,figure{margin:0;padding:0}
 h1,h2,h3{font-weight:400;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 p,li{text-wrap:pretty;list-style:none}
 .nw{display:inline-block}
+.en{position:absolute;top:7px;right:24px;pointer-events:none;user-select:none;line-height:1}
+.en::before{content:"11981   419 488 71   591 718 9181419   7127321 893   9168   51 718   888  ";white-space:pre;font-size:10px;letter-spacing:0;color:rgba(250,251,253,.55)}
+@media (max-width:430px){.en{right:20px}.en::before{font-size:8.5px}}
 .menu{display:none}
 summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
 @media (max-width:820px){.nav{display:none!important}.menu{display:block}}
@@ -29,6 +32,7 @@ html{scroll-behavior:smooth}
 <div id="top" style="font-family: 'Microsoft JhengHei', '微軟正黑體', 'PingFang TC', 'Heiti TC', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif; font-size: 18px; line-height: 2; letter-spacing: 0.04em; color: #2A211E; background: #F1E9E2; overflow-x: clip">
 
 <header style="position: relative; z-index: 3; background: #E6D9CD">
+<div class="en" aria-hidden="true"></div>
 <div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
 <a href="#top" style="color: #2A211E; text-decoration: none; font-size: 20px; letter-spacing: 0.08em; white-space: nowrap">Ginger Lin 林逸蓁</a>
 <nav class="nav" aria-label="主選單" style="display: flex; gap: 36px; font-size: 17px">
@@ -98,37 +102,35 @@ html{scroll-behavior:smooth}
 </section>
 
 <section style="background: #5A1522; color: #F4E8DE">
-<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 96px">
-<div style="flex: 1 1 360px; min-width: 0">
-<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.75; letter-spacing: 0.06em"><span class="nw">AI 人才需求</span><span class="nw">成長最快的，</span><br><span class="nw">正是這兩種人。</span></h2>
-<p style="margin-top: 24px; color: #E6CFC2"><span class="nw">會做的人，要能讓價值被買單；</span><br><span class="nw">會賣的人，要能把價值系統化。</span></p>
-</div>
-<div style="flex: 1.3 1 460px; min-width: 0">
-<h3 style="font-size: 18px; line-height: 1.7; color: #E6CFC2"><span class="nw">台灣 AI 工作機會增幅，</span><span class="nw">2022 至 2026 年</span></h3>
-<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 28px">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px 96px">
+<h2 style="flex: 1 1 400px; min-width: 0; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.8; letter-spacing: 0.04em"><span class="nw">會做的人，</span><br><span class="nw">要能讓價值被買單；</span><br><span style="display: block; height: 0.7em"></span><span class="nw">會賣的人，</span><br><span class="nw">要能把價值系統化。</span></h2>
+<div style="flex: 1.1 1 440px; min-width: 0">
+<div style="display: flex; flex-direction: column; gap: 56px">
 <div>
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px">
-<p style="line-height: 1.7; letter-spacing: 0"><span style="font-size: 23px">Builder</span> <span style="font-size: 17px; color: #E6CFC2">專案／產品管理類</span></p>
-<p style="font-size: clamp(26px, 3.2vw, 44px); line-height: 1.4; letter-spacing: 0; color: #DDB56C">+263.1%</p>
+<p style="line-height: 1.5"><span style="font-size: 26px; letter-spacing: 0.01em; color: #DDB56C">Builder</span> <span class="nw" style="font-size: 18px; color: #E6CFC2">把想法落地、建立系統的人</span></p>
+<div style="margin-top: 18px; display: flex; align-items: flex-end; gap: clamp(14px, 2vw, 24px)">
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 60px; min-width: 0; height: auto"><path fill="#DDB56C" fill-rule="evenodd" d="M4 4h40v56H29V46H19v14H4zM12 13v7h7v-7zM29 13v7h7v-7zM12 28v7h7v-7zM29 28v7h7v-7z"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 60px; min-width: 0; height: auto"><path fill="#DDB56C" fill-rule="evenodd" d="M4 4h40v56H29V46H19v14H4zM12 13v7h7v-7zM29 13v7h7v-7zM12 28v7h7v-7zM29 28v7h7v-7z"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 60px; min-width: 0; height: auto"><path fill="#DDB56C" fill-rule="evenodd" d="M4 4h40v56H29V46H19v14H4zM12 13v7h7v-7zM29 13v7h7v-7zM12 28v7h7v-7zM29 28v7h7v-7z"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 60px; min-width: 0; height: auto"><path fill="#85434C" fill-rule="evenodd" d="M4 4h40v56H29V46H19v14H4zM12 13v7h7v-7zM29 13v7h7v-7zM12 28v7h7v-7zM29 28v7h7v-7z"></path></svg>
 </div>
-<div style="margin-top: 8px; width: 100%; height: 28px; background: #DDB56C"></div>
-</div>
-<div>
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px">
-<p style="line-height: 1.7; letter-spacing: 0"><span style="font-size: 23px">Seller</span> <span style="font-size: 17px; color: #E6CFC2">業務銷售類</span></p>
-<p style="font-size: clamp(26px, 3.2vw, 44px); line-height: 1.4; letter-spacing: 0; color: #E09A70">+247.8%</p>
-</div>
-<div style="margin-top: 8px; width: 94.2%; height: 28px; background: #E09A70"></div>
+<p style="margin-top: 18px; font-size: clamp(21px, 1.9vw, 27px); line-height: 1.6"><span class="nw">4 家公司，</span><span class="nw">有 3 家需要</span></p>
 </div>
 <div>
-<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 20px">
-<p style="line-height: 1.7"><span style="font-size: 19px; letter-spacing: 0.02em">整體招募市場（不限 AI）</span></p>
-<p style="font-size: 22px; line-height: 1.4; letter-spacing: 0; color: #CDB0A6">+22.9%</p>
+<p style="line-height: 1.5"><span style="font-size: 26px; letter-spacing: 0.01em; color: #E09A70">Seller</span> <span class="nw" style="font-size: 18px; color: #E6CFC2">讓價值被買單的人</span></p>
+<div style="margin-top: 18px; display: flex; align-items: flex-end; gap: clamp(6px, 1vw, 14px)">
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="#E09A70"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="#E09A70"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></path></svg>
+<svg viewBox="0 0 48 60" aria-hidden="true" style="display: block; flex: 0 1 48px; min-width: 0; height: auto"><circle cx="24" cy="15" r="11" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></circle><path d="M4 57c0-15 8-24 20-24s20 9 20 24z" fill="none" stroke="#B9828A" stroke-width="2" stroke-dasharray="4 4"></path></svg>
 </div>
-<div style="margin-top: 8px; width: 8.7%; height: 14px; background: #CDB0A6"></div>
+<p style="margin-top: 18px; font-size: clamp(21px, 1.9vw, 27px); line-height: 1.6"><span class="nw">7 個職缺，</span><span class="nw">搶 1 個業務</span></p>
 </div>
 </div>
-<p style="margin-top: 32px; font-size: 16px; line-height: 1.8; letter-spacing: 0.02em; color: #DCC3B7">資料來源：<a href="https://blog.104.com.tw/104data-ai-trend-report-2026/" style="color: #E9C98F; text-underline-offset: 5px"><span class="nw">104 學習《104 AI人才趨勢報告》，</span><span class="nw">2026/6/24</span></a><br><span class="nw">Builder、Seller 為 Ginger 依職務性質</span><span class="nw">對應的代表職類。</span></p>
+<p style="margin-top: 48px; font-size: 16px; line-height: 1.8; letter-spacing: 0.02em; color: #DCC3B7"><span class="nw">資料來源：</span><br><span class="nw">Builder：<a href="https://ws.ndc.gov.tw/001/administrator/18/relfile/6037/9935/802bf3b8-6761-412c-9649-5a007a672d29.pdf" style="color: #E9C98F; text-underline-offset: 5px">數位產業署 AI 人才需求調查</a>，</span><span class="nw">AI 應用服務業，2025/12</span><br><span class="nw">Seller：<a href="https://udn.com/news/story/7238/9914745" style="color: #E9C98F; text-underline-offset: 5px">104《2026 製造業人才報告書》</a>，</span><span class="nw">製造業，2026/12</span></p>
 </div>
 </div>
 </section>
