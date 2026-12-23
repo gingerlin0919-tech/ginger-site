@@ -9,320 +9,284 @@
 <meta property="og:description" content="《把資歷變資產》作者｜20+ 年企業經營層幕僚">
 <meta property="og:image" content="https://ginger.elites888.com/ginger_portrait.jpg">
 <style>
-  :root{
-    --bg:#111111; --bg2:#181818; --ink:#F2EEE6; --mute:#A8A39A; --line:#2C2B29; --accent:#C8A464;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{background:var(--bg);color:var(--ink);font-family:"Microsoft JhengHei","微軟正黑體","PingFang TC","Heiti TC",sans-serif;font-size:17px;line-height:1.85;letter-spacing:.02em;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  img{display:block;max-width:100%;height:auto}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
-  .nw{display:inline-block;white-space:nowrap}
-  h1,h2,h3{font-weight:700;line-height:1.45;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
-  p,li{text-wrap:pretty}
-
-  /* header */
-  header{position:sticky;top:0;z-index:10;background:rgba(17,17,17,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-  .bar{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-size:18px;font-weight:700;letter-spacing:.04em}
-  .brand span{color:var(--mute);font-weight:400;margin-left:6px}
-  nav{display:flex;gap:28px;font-size:15px;color:var(--mute)}
-  nav a:hover{color:var(--ink)}
-  @media (max-width:760px){nav{display:none}}
-
-  /* buttons */
-  .btn{display:inline-block;padding:13px 26px;border-radius:999px;font-size:15px;font-weight:700;letter-spacing:.06em;transition:opacity .2s}
-  .btn:hover{opacity:.85}
-  .btn-solid{background:var(--accent);color:#111}
-  .btn-text{color:var(--accent);padding-left:4px;padding-right:4px;border-bottom:1px solid var(--accent);border-radius:0}
-
-  section{padding:96px 0}
-  @media (max-width:640px){section{padding:64px 0}}
-  .alt{background:var(--bg2)}
-  .eyebrow-free h2{font-size:30px;margin-bottom:20px}
-  @media (max-width:640px){.eyebrow-free h2{font-size:24px}}
-  .lead{color:var(--mute);max-width:36em}
-
-  /* hero */
-  .hero{padding:56px 0 96px}
-  .hero-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
-  .hero-photo{border-radius:4px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
-  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 20%}
-  .hero h1{font-size:40px;margin-bottom:24px}
-  .hero .who{color:var(--mute);margin-bottom:36px}
-  .hero .actions{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-  @media (max-width:860px){
-    .hero-grid{grid-template-columns:1fr;gap:36px}
-    .hero-photo{max-width:420px}
-    .hero h1{font-size:26px}
-  }
-
-  /* about */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px}
-  .creds{list-style:none;color:var(--mute);font-size:15px}
-  .creds li{padding:14px 0;border-bottom:1px solid var(--line)}
-  .creds b{display:block;color:var(--accent);font-weight:700;font-size:16px;margin-bottom:2px}
-  .creds li:first-child{border-top:1px solid var(--line)}
-  .edu{margin-top:20px;font-size:14px;color:var(--mute);line-height:1.9}
-  .scene{margin-top:36px}
-  .scene img{width:100%;border-radius:4px}
-  .scene figcaption{margin-top:10px;font-size:14px;color:var(--mute)}
-  @media (max-width:760px){.about-grid{grid-template-columns:1fr;gap:36px}}
-
-  /* book */
-  .book-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
-  .book-grid img{max-width:320px;margin:0 auto}
-  .quote{font-size:19px;margin:8px 0 28px;color:var(--ink)}
-  .game{list-style:none;margin-bottom:32px}
-  .game li{padding:12px 0;color:var(--mute);border-bottom:1px solid var(--line)}
-  .game b{color:var(--accent);display:block;font-weight:700;margin-bottom:2px}
-  .endorse{margin-top:72px}
-  .endorse h3{font-size:20px;margin-bottom:20px}
-  .endorse ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
-  .endorse li{padding:14px 0;border-bottom:1px solid var(--line);font-size:15px;line-height:1.7}
-  .endorse b{display:block;color:var(--ink);font-weight:700;font-size:16px}
-  .endorse span{color:var(--mute)}
-  @media (max-width:760px){.endorse ul{grid-template-columns:1fr}}
-  @media (max-width:760px){.book-grid{grid-template-columns:1fr;gap:32px}.book-grid img{max-width:220px}}
-
-  .rank{margin:0 0 28px;font-size:15px;color:var(--mute)}
-  .rank ul{list-style:none;margin-top:8px}
-  .rank li{padding:4px 0 4px 16px;position:relative;color:var(--ink)}
-  .rank li::before{content:"";position:absolute;left:0;top:15px;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-  .buy{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
-  .buy .btn{padding:11px 22px}
-
-  /* book fair */
-  .fair{text-align:center;padding:72px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .fair-tag{color:var(--accent);font-size:15px;font-weight:700;letter-spacing:.08em;margin-bottom:14px}
-  .fair h2{margin-bottom:8px}
-  .fair-sub{color:var(--mute);margin-bottom:20px}
-  .fair-time{font-weight:700;margin-bottom:8px}
-  .fair-gift{color:var(--mute);margin-bottom:28px}
-  @media (max-width:640px){.fair{padding:56px 0}.fair-gift,.fair-sub{font-size:15px}}
-
-  /* trends */
-  .tr{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:44px}
-  .tr a{display:flex;flex-direction:column;height:100%}
-  .tr img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-bottom:18px}
-  .tr .no{color:var(--accent);font-size:13px;font-weight:700;letter-spacing:.08em;margin-bottom:10px}
-  .tr .t{font-size:20px;font-weight:700;line-height:1.5;margin-bottom:10px}
-  .tr .d{color:var(--mute);font-size:15px;line-height:1.8;flex:1}
-  .tr .go{color:var(--accent);font-weight:700;font-size:14px;margin-top:16px}
-  .tr a:hover .t{color:var(--accent)}
-  .tr-more{display:inline-block;margin-top:40px}
-  @media (max-width:860px){.tr{grid-template-columns:1fr;gap:36px}}
-
-  /* paths */
-  .paths{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:48px}
-  .paths h3{font-size:22px;margin-bottom:12px}
-  .paths p{color:var(--mute);margin-bottom:20px}
-  @media (max-width:760px){.paths{grid-template-columns:1fr;gap:48px}}
-
-  /* resources */
-  .res{list-style:none;margin-top:44px;display:grid;grid-template-columns:repeat(5,1fr);gap:36px 28px}
-  .res a{display:flex;flex-direction:column;gap:8px;height:100%}
-  .res .ico{width:40px;height:40px;color:var(--accent);margin-bottom:8px}
-  .res .ico svg{width:100%;height:100%;display:block}
-  .res .name{font-weight:700;font-size:17px}
-  .res .desc{color:var(--mute);font-size:14px;line-height:1.75;flex:1}
-  .res .go{color:var(--accent);font-weight:700;font-size:14px;margin-top:4px}
-  .res a:hover .name{color:var(--accent)}
-  @media (max-width:900px){.res{grid-template-columns:repeat(3,1fr)}}
-  @media (max-width:560px){.res{grid-template-columns:1fr 1fr;gap:32px 20px}.res .ico{width:34px;height:34px}}
-
-  footer{padding:48px 0;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
-  .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-  .company{margin-top:12px;font-size:13px}
-
-  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#F1E9E2}
+a{color:#6B1A28}a:hover{color:#8A4B2A}
+a:focus-visible,summary:focus-visible{outline:2px solid #8A4B2A;outline-offset:4px}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+h1,h2,h3{font-weight:400;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+p,li{text-wrap:pretty;list-style:none}
+.nw{display:inline-block}
+.menu{display:none}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+@media (max-width:820px){.nav{display:none!important}.menu{display:block}}
+@media (max-width:580px){.sep{display:none}}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://ginger.elites888.com/#ginger", "name": "Ginger Lin", "alternateName": "林逸蓁", "url": "https://ginger.elites888.com/", "image": "https://ginger.elites888.com/ginger_portrait.jpg", "description": "《把資歷變資產》作者，20+ 年企業經營層幕僚。協助工作者把經驗變成能持續創造價值的資產，也協助企業留住與培養長期人才。", "knowsAbout": ["職涯資產", "把資歷變資產", "資產型人才", "人才培育", "經營層視角", "高單價成交", "NLP", "AI 職場趨勢"], "sameAs": ["https://www.youtube.com/@gingerlin8568", "https://www.linkedin.com/in/ginger-lin-12b7a274/", "https://www.threads.com/@ginger.career.assets", "https://www.instagram.com/47gingerlab/", "https://ginger.buzzsprout.com/", "https://open.spotify.com/show/7EKQQERlSVzEewlJ3zWlLt"], "workExample": {"@type": "Book", "name": "把資歷變資產", "url": "https://book.elites888.com", "author": {"@id": "https://ginger.elites888.com/#ginger"}}}</script>
 </head>
 <body>
+<div id="top" style="font-family: 'Microsoft JhengHei', '微軟正黑體', 'PingFang TC', 'Heiti TC', 'Noto Sans TC', 'Noto Sans CJK TC', sans-serif; font-size: 18px; line-height: 2; letter-spacing: 0.04em; color: #2A211E; background: #F1E9E2; overflow-x: clip">
 
-<header>
-  <div class="wrap bar">
-    <a href="#top" class="brand">Ginger Lin<span>林逸蓁</span></a>
-    <nav>
-      <a href="#about">關於</a>
-      <a href="#book">新書</a>
-      <a href="#trends">AI 職場趨勢</a>
-      <a href="#work">合作</a>
-      <a href="#resources">免費資源</a>
-    </nav>
-  </div>
+<header style="position: relative; z-index: 3; background: #E6D9CD">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<a href="#top" style="color: #2A211E; text-decoration: none; font-size: 20px; letter-spacing: 0.08em; white-space: nowrap">Ginger Lin 林逸蓁</a>
+<nav class="nav" aria-label="主選單" style="display: flex; gap: 36px; font-size: 17px">
+<a href="#about" style="color: #4A3B35; text-decoration: none; padding: 6px 0">關於</a>
+<a href="#book" style="color: #4A3B35; text-decoration: none; padding: 6px 0">新書</a>
+<a href="#trends" style="color: #4A3B35; text-decoration: none; padding: 6px 0">AI 職場趨勢</a>
+<a href="#work" style="color: #4A3B35; text-decoration: none; padding: 6px 0">合作</a>
+<a href="#resources" style="color: #4A3B35; text-decoration: none; padding: 6px 0">免費資源</a>
+</nav>
+<details class="menu" style="position: relative">
+<summary style="padding: 6px 0 6px 16px">選單</summary>
+<nav aria-label="手機選單" style="position: absolute; right: 0; top: 48px; width: 200px; padding: 12px 24px; background: #2A1216; display: flex; flex-direction: column">
+<a href="#about" style="color: #F1E9E2; text-decoration: none; padding: 8px 0">關於</a>
+<a href="#book" style="color: #F1E9E2; text-decoration: none; padding: 8px 0">新書</a>
+<a href="#trends" style="color: #F1E9E2; text-decoration: none; padding: 8px 0">AI 職場趨勢</a>
+<a href="#work" style="color: #F1E9E2; text-decoration: none; padding: 8px 0">合作</a>
+<a href="#resources" style="color: #F1E9E2; text-decoration: none; padding: 8px 0">免費資源</a>
+</nav>
+</details>
+</div>
 </header>
 
-<main id="top">
+<section style="background: #E6D9CD; overflow: hidden">
+<div style="box-sizing: border-box; max-width: 1360px; margin: 0 auto; padding: 0 24px; display: flex; flex-wrap: wrap; align-items: center; column-gap: clamp(40px, 7vw, 104px)">
+<div style="flex: 1 1 340px; min-width: 0; height: clamp(400px, 56vw, 760px); overflow-x: visible; overflow-y: clip; position: relative">
+<img src="/hero-sketch.webp" srcset="/hero-sketch-m.webp 1665w, /hero-sketch.webp 2452w" sizes="(max-width:820px) 760px, 1442px" width="2452" height="1472" fetchpriority="high" alt="Ginger Lin 林逸蓁的黑白素描肖像，手托下巴望向遠方，坐在沙發上，膝上放著一本打開的書" style="position: absolute; top: 0; left: calc(50% - 14px); display: block; width: auto; height: 114%; max-width: none; transform: translateX(-28.8%)">
+</div>
+<div style="flex: 1 1 420px; min-width: 0; padding: 40px 0 72px; position: relative; z-index: 1">
+<h1 style="font-size: clamp(26px, 3.1vw, 44px); line-height: 1.7; letter-spacing: 0.05em"><span class="nw">無論是企業或是個人，</span><br><span class="nw">累積的不該只有資歷，</span><br><span class="nw">而是<strong style="font-weight: 700; color: #6B1A28">把資歷變資產</strong></span><span class="nw">的能力。</span></h1>
+<p style="margin-top: 28px; font-size: 17px; letter-spacing: 0.02em; color: #4A3B35"><span class="nw" style="margin-left: -0.5em">《把資歷變資產》作者<span class="sep">｜</span></span><span class="nw">20+ 年企業經營層幕僚｜15+ 年人才發展</span><br><span class="nw">G.A.M.E. 職涯賽局法則™ 創始人</span><br><span class="nw">資產型人才™ 概念推動</span><span class="nw">與認證創始人</span></p>
+<div style="margin-top: 40px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 36px">
+<a href="https://workshop.elites888.com/" style="padding: 11px 36px; background: #6B1A28; color: #F7EFE8; text-decoration: none; letter-spacing: 0.1em">實戰工作坊</a>
+<a href="#book" style="padding: 8px 0; text-underline-offset: 8px">認識新書</a>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- 首屏 -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-photo">
-        <img src="https://ginger.elites888.com/ginger_portrait.jpg" alt="Ginger Lin 林逸蓁" width="800" height="1000">
-      </div>
-      <div>
-        <h1><span class="nw">讓每一段經歷產生複利，</span><span class="nw">讓每一次投入都成為</span><span class="nw">持續創造價值的資產。</span></h1>
-        <p class="who">《把資歷變資產》作者<br>20+ 年企業經營層幕僚</p>
-        <div class="actions">
-          <a class="btn btn-solid" href="https://workshop.elites888.com/">實戰工作坊</a>
-          <a class="btn btn-text" href="#book">認識新書</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="bookfair" style="background: #2A1216; color: #F1E9E2">
+<div style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px 48px">
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="font-size: clamp(22px, 2vw, 28px); line-height: 1.6; letter-spacing: 0.06em"><span class="nw">你的資歷，</span><span class="nw">正在增值還是折舊？</span></h2>
+<p style="margin-top: 8px; color: #DCC9BC; font-size: 17px"><span class="nw">2027 台北國際書展直播講座</span><br><span class="nw">2/19（五）11:00–11:30，</span><span class="nw">書展直播室</span></p>
+<p style="margin-top: 20px; font-size: 18px; line-height: 1.9; color: #E9C98F"><span class="nw">參與即贈</span><span class="nw">「AI 幕僚體驗版」</span></p>
+<p style="font-size: 17px; line-height: 1.9; color: #DCC9BC"><span class="nw">拆解你說不清楚的判斷，</span><span class="nw">找到你的差異化，</span><span class="nw">讓對的人知道</span><span class="nw">為什麼該倚重你。</span></p>
+</div>
+<a href="https://line.me/R/ti/p/@elites888" style="padding: 10px 28px; border: 1px solid #C9A25F; color: #E3C68E; text-decoration: none; font-size: 17px"><span class="nw">加入 LINE，</span><span class="nw">收到直播提醒</span></a>
+</div>
+</section>
 
-  <!-- 書展直播（2027/2/19 後移除） -->
-  <section id="bookfair" class="eyebrow-free fair">
-    <div class="wrap">
-      <p class="fair-tag">2027 台北國際書展｜直播講座</p>
-      <h2><span class="nw">你的資歷，</span><span class="nw">正在增值還是折舊？</span></h2>
-      <p class="fair-sub">AI時代的職涯資產配置與複利策略</p>
-      <p class="fair-time">2/19（五）11:00–11:30｜書展直播室</p>
-      <p class="fair-gift">參與即贈獨家<span class="nw">「AI 職涯資產盤點指令」</span><span class="nw">＋AI 幕僚體驗</span></p>
-      <a class="btn btn-solid" href="https://line.me/R/ti/p/@elites888">加入 LINE，收到直播提醒</a>
-    </div>
-  </section>
+<section style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: clamp(80px, 11vw, 160px) 24px">
+<div style="text-align: center">
+<h2 style="font-size: clamp(25px, 2.8vw, 40px); line-height: 1.7; letter-spacing: 0.08em"><span class="nw">AI 時代，</span><span class="nw">兩種稀缺人才</span></h2>
+<p style="margin-top: 16px; color: #5A4840"><span class="nw">陪個人成為這樣的人才，</span><span class="nw">幫企業打造這樣的團隊。</span></p>
+</div>
+<div style="margin-top: clamp(48px, 6vw, 88px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 56px 0">
+<div style="text-align: center">
+<p lang="en" style="font-size: clamp(52px, 7.4vw, 104px); line-height: 1.1; letter-spacing: 0; color: #6B1A28">Builder</p>
+<p style="margin-top: 20px; font-size: 20px">把價值系統化</p>
+</div>
+<div style="text-align: center">
+<p lang="en" style="font-size: clamp(52px, 7.4vw, 104px); line-height: 1.1; letter-spacing: 0; color: #9A5530">Seller</p>
+<p style="margin-top: 20px; font-size: 20px">讓價值被買單</p>
+</div>
+</div>
+<p style="margin-top: clamp(48px, 6vw, 80px); text-align: center; font-size: clamp(19px, 1.7vw, 24px); line-height: 1.8"><span class="nw">這就是《把資歷變資產》</span><span class="nw">想要培養的<strong style="color: #6B1A28">資產型人才</strong>。</span></p>
+</section>
 
-  <!-- 關於 -->
-  <section id="about" class="alt eyebrow-free">
-    <div class="wrap about-grid">
-      <div>
-        <h2>關於我</h2>
-        <p class="lead">在台灣大型集團擔任經營層幕僚超過 20 年，歷任董事長特助、經營企劃主管與企業內部講師。近距離看見企業如何評估人才、配置資源，也看見許多人很努力，卻沒能把經驗變成持續創造價值的資產；<span class="nw">而企業也常隨著員工離職，</span>讓累積多年的<span class="nw">能力與經驗</span><span class="nw">跟著流失。</span></p>
-        <p class="lead" style="margin-top:16px">工作者和老闆，<span class="nw">只是站的角度不同，</span><span class="nw">要的其實一樣：</span><br>老闆希望資源放在對的位置，<span class="nw">把價值放大；</span><br>工作者希望有限的時間和精力，<span class="nw">花在值得的地方，</span><span class="nw">事半功倍。</span></p>
-        <p class="lead" style="margin-top:16px">所以我把這些觀察寫成<span class="nw">《把資歷變資產》，</span><br>希望讓工作者<span class="nw">找到能發揮的舞台，</span><span class="nw">即使換了職位、</span><span class="nw">換了職務，</span><span class="nw">甚至換了跑道，</span><span class="nw">過去的經驗都能移轉，</span><span class="nw">不浪費過去的投入；</span><br>也讓企業把好的經驗<span class="nw">一直傳承下去，</span><span class="nw">即使換了主管、</span><span class="nw">組織調整，</span><span class="nw">甚至人才離開，</span><span class="nw">經驗都能留下，</span><span class="nw">讓過去的累積</span><span class="nw">持續產生價值。</span></p>
-      </div>
-      <ul class="creds">
-        <li><b>20+ 年企業經營層幕僚</b>了解關鍵人物在乎的點，<span class="nw">讓你的投入不再靠瞎猜</span></li>
-        <li><b>師承 Dan Lok，高單價成交教練</b>用高價值溝通的思考方式，<span class="nw">讓你的價值</span><span class="nw">被看見、被倚重</span></li>
-        <li><b>15+ 年企業內訓講師（基層主管、中高階主管）</b>熟悉主管和資深工作者卡在哪裡，減少你解釋情境的時間成本</li>
-        <li><b>NLP 專業執行師</b>找出卡住你的那一層，讓想要的和做的方向一致</li>
-        <li><b>GPHR 全球人力資源管理師</b>用國際人才發展的框架，辨識你資歷資產化的潛能</li>
-        <li><b>勞動部就業服務乙級技術士</b>以職涯發展與勞動法規的框架，給你<span class="nw">就業市場的全局觀</span></li>
-        <li><b>104 人力銀行 Giver 職涯志工</b>協助不同產業的工作者，<span class="nw">理解與梳理</span><span class="nw">他們的職涯卡關</span></li>
-      </ul>
-    </div>
-  </section>
+<section style="background: #5A1522; color: #F4E8DE">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(72px, 9vw, 128px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 96px">
+<div style="flex: 1 1 360px; min-width: 0">
+<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.75; letter-spacing: 0.06em"><span class="nw">AI 人才需求</span><span class="nw">成長最快的，</span><br><span class="nw">正是這兩種人。</span></h2>
+<p style="margin-top: 24px; color: #E6CFC2"><span class="nw">會做的人，要能讓價值被買單；</span><br><span class="nw">會賣的人，要能把價值系統化。</span></p>
+</div>
+<div style="flex: 1.3 1 460px; min-width: 0">
+<h3 style="font-size: 18px; line-height: 1.7; color: #E6CFC2"><span class="nw">台灣 AI 工作機會增幅，</span><span class="nw">2022 至 2026 年</span></h3>
+<div style="margin-top: 28px; display: flex; flex-direction: column; gap: 28px">
+<div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px">
+<p style="line-height: 1.7; letter-spacing: 0"><span style="font-size: 23px">Builder</span> <span style="font-size: 17px; color: #E6CFC2">專案／產品管理類</span></p>
+<p style="font-size: clamp(26px, 3.2vw, 44px); line-height: 1.4; letter-spacing: 0; color: #DDB56C">+263.1%</p>
+</div>
+<div style="margin-top: 8px; width: 100%; height: 28px; background: #DDB56C"></div>
+</div>
+<div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 12px">
+<p style="line-height: 1.7; letter-spacing: 0"><span style="font-size: 23px">Seller</span> <span style="font-size: 17px; color: #E6CFC2">業務銷售類</span></p>
+<p style="font-size: clamp(26px, 3.2vw, 44px); line-height: 1.4; letter-spacing: 0; color: #E09A70">+247.8%</p>
+</div>
+<div style="margin-top: 8px; width: 94.2%; height: 28px; background: #E09A70"></div>
+</div>
+<div>
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 20px">
+<p style="line-height: 1.7"><span style="font-size: 19px; letter-spacing: 0.02em">整體招募市場（不限 AI）</span></p>
+<p style="font-size: 22px; line-height: 1.4; letter-spacing: 0; color: #CDB0A6">+22.9%</p>
+</div>
+<div style="margin-top: 8px; width: 8.7%; height: 14px; background: #CDB0A6"></div>
+</div>
+</div>
+<p style="margin-top: 32px; font-size: 16px; line-height: 1.8; letter-spacing: 0.02em; color: #DCC3B7">資料來源：<a href="https://blog.104.com.tw/104data-ai-trend-report-2026/" style="color: #E9C98F; text-underline-offset: 5px"><span class="nw">104 學習《104 AI人才趨勢報告》，</span><span class="nw">2026/6/24</span></a><br><span class="nw">Builder、Seller 為 Ginger 依職務性質</span><span class="nw">對應的代表職類。</span></p>
+</div>
+</div>
+</section>
 
-  <!-- 新書 -->
-  <section id="book" class="eyebrow-free">
-    <div class="wrap">
-      <div class="book-grid">
-        <img src="https://ginger.elites888.com/book_3d_cover.png" alt="《把資歷變資產》書封" width="600" height="800">
-        <div>
-          <h2>《把資歷變資產》</h2>
-          <p class="quote">做過的事，是資歷；<br><span class="nw">能被持續運用、重新組合與放大，</span><span class="nw">才會成為資產。</span></p>
-          <ul class="game">
-            <li><b>G — Gauge｜評估籌碼</b>經驗的價值，不在於做過多少，而在於現在還值多少。</li>
-            <li><b>A — Allocate｜配置組合</b>資源的價值，不在於擁有多少，而在於能否配置出加乘效果。</li>
-            <li><b>M — Multiply｜倍增估值</b>價值的倍增，不在於用力推銷自己，而在於讓對的人主動選擇你。</li>
-            <li><b>E — Expand｜自動擴張</b>資產的擴張，不在於一個人持續累積，而在於帶動更多人共同創造。</li>
-          </ul>
-          <div class="rank">
-            <p>感謝各界推薦與讀者支持。<br>2026/9/19 上市後，榮登各大通路暢銷榜：</p>
-            <ul>
-              <li>博客來即時榜第 24 名、<span class="nw">全站暢銷第 63 名</span></li>
-              <li>博客來、誠品新書榜前 20 名</li>
-              <li>momo 組織管理熱銷榜第 5 名</li>
-            </ul>
-          </div>
-          <div class="buy">
-            <a class="btn btn-solid" href="https://www.books.com.tw/products/0011062930">博客來</a>
-            <a class="btn btn-solid" href="https://www.eslite.com/product/10012013192683223251008">誠品</a>
-            <a class="btn btn-solid" href="https://www.momoshop.com.tw/product/15681273">momo</a>
-          </div>
-        </div>
-      </div>
-      <div class="endorse">
-        <h3>推薦人</h3>
-        <ul>
-          <li><b>蘇一仲</b><span>和泰興業股份有限公司會長</span></li>
-          <li><b>Dan Lok 駱鋒</b><span>華裔全球商業策略家，Dragon 100 創始人</span></li>
-          <li><b>林修禾</b><span>美股價值投資 BOS 巴菲特線上學院創辦人</span></li>
-          <li><b>何飛鵬</b><span>城邦出版集團創辦人</span></li>
-          <li><b>林明樟（MJ）</b><span>連續創業家暨兩岸三地上市公司指名度最高的頂尖財報職業講師</span></li>
-          <li><b>郝旭烈（郝哥）</b><span>郝聲音 YT 播客主持人</span></li>
-          <li><b>老獅說 Lion</b><span>知名個人 IP 教練</span></li>
-          <li><b>陳欣怡</b><span>安馨傳誠家族辦公室總經理</span></li>
-          <li><b>Hogan Lee</b><span>華人 NLP 暨催眠推廣教育中心執行長與<span class="nw">首席講師</span></span></li>
-          <li><b>王國欽</b><span>臺灣師範大學運動休閒與餐旅管理研究所教授</span></li>
-          <li><b>孫弘岳</b><span>臺灣師範大學科技人資系教授、國際人力資源認證協會 IHRCI 榮譽董事</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<section id="work" style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: clamp(80px, 10vw, 152px) 24px">
+<h2 style="text-align: center; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.7; letter-spacing: 0.07em"><span class="nw">工作者和老闆，</span><span class="nw">只是站的角度不同，</span><br><span class="nw">要的其實一樣。</span></h2>
+<div style="margin-top: clamp(44px, 5vw, 76px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 72px clamp(48px, 9vw, 136px)">
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<p style="font-size: 20px; line-height: 1.9"><span class="nw">工作者希望自己有限的</span><span class="nw">精力與時間，</span><br><strong class="nw" style="color: #6B1A28">放在值得的地方，</strong><span class="nw">事半功倍。</span></p>
+<h3 style="margin-top: 40px; font-size: 24px; line-height: 1.6; color: #6B1A28">給個人</h3>
+<p style="margin-top: 8px; margin-bottom: 20px; color: #4A3B35"><span class="nw">把你的專業價值放大，</span><span class="nw">讓對的人看見。</span></p>
+<a href="https://workshop.elites888.com/" style="padding: 6px 0; text-underline-offset: 8px">了解一日工作坊</a>
+<a href="https://check.elites888.com/" style="padding: 6px 0; text-underline-offset: 8px">先做資歷資產測試</a>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-start">
+<p style="font-size: 20px; line-height: 1.9"><span class="nw">老闆希望資源</span><br><strong class="nw" style="color: #6B1A28">放在對的位置，</strong><span class="nw">放大價值。</span></p>
+<h3 style="margin-top: 40px; font-size: 24px; line-height: 1.6; color: #6B1A28">給企業</h3>
+<p style="margin-top: 8px; margin-bottom: 20px; color: #4A3B35"><span class="nw">找出目前</span><span class="nw">人才配置的卡點。</span></p>
+<a href="https://b2b.elites888.com/#book" style="padding: 6px 0; text-underline-offset: 8px">預約初步人財健檢</a>
+<a href="https://speech.elites888.com/" style="padding: 6px 0; text-underline-offset: 8px">演講與內訓邀約</a>
+</div>
+</div>
+</section>
 
-  <!-- AI 職場趨勢：文章清單在 /trends/articles.json，首頁自動顯示最新 3 篇 -->
-  <section id="trends" class="eyebrow-free">
-    <div class="wrap">
-      <h2>AI 職場趨勢</h2>
-      <p class="lead">AI 時代，你需要的不是跟著趨勢學 AI，<span class="nw">而是看懂哪些資歷，</span><span class="nw">在任何工作型態下</span><span class="nw">都還能創造價值。</span></p>
-      <ul class="tr" id="tr-list">
-        <li><a href="/trends/builder-seller.html"><img src="/trends/img/cover-i.jpg" alt="" loading="lazy" width="1600" height="900"><span class="no">幕僚觀察 01</span><span class="t">AI 時代，<span class="nw">組織只會搶兩種人</span></span><span class="d">Cloudflare 營收創新高，卻裁掉兩成人力。AI 時代，組織真正搶的是哪兩種人？你的資歷，又在往哪一邊累積？</span><span class="go">閱讀全文 →</span></a></li>
-        <li><a href="/trends/japan-work.html"><img src="/trends/img/cover-j.jpg" alt="" loading="lazy" width="1600" height="900"><span class="no">幕僚觀察 02</span><span class="t">一人公司越來越多，<span class="nw">競爭更激烈</span></span><span class="d">日本非正規雇用、副業與自由工作者一路增加。當一人公司變多，市場的辨識度就會降低，台灣可以借鏡什麼？</span><span class="go">閱讀全文 →</span></a></li>
-        <li><a href="/trends/frame-update.html"><img src="/trends/img/cover-l.jpg" alt="" loading="lazy" width="1600" height="900"><span class="no">幕僚觀察 03</span><span class="t">iOS 都會固定更新，<span class="nw">你的認知框架呢？</span></span><span class="d">我曾對大健康產業有很深的成見，直到我做了這些事，才發現我的看法還停在十年前。</span><span class="go">閱讀全文 →</span></a></li>
-      </ul>
-      <a class="btn btn-text tr-more" href="/trends/">看所有觀察</a>
-    </div>
-  </section>
-  <script>
-  (function(){
-    var list=document.getElementById('tr-list'); if(!list||!window.fetch) return;
-    fetch('/trends/articles.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(a){
-      if(!a||!a.length) return;
-      var esc=function(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML};var tt=function(t){var i=t.indexOf('，');return i<0?esc(t):'<span class="nw">'+esc(t.slice(0,i+1))+'</span><span class="nw">'+esc(t.slice(i+1))+'</span>'};
-      list.innerHTML=a.slice(-3).map(function(x){
-        return '<li><a href="'+esc(x.url)+'">'+(x.img?'<img src="'+esc(x.img)+'" alt="" loading="lazy" width="1600" height="900">':'')+'<span class="no">'+esc(x.label)+'</span><span class="t">'+tt(x.title)+'</span><span class="d">'+esc(x.summary)+'</span><span class="go">閱讀全文 →</span></a></li>';
-      }).join('');
-    }).catch(function(){});
-  })();
-  </script>
+<section id="about" style="background: #E6D9CD">
+<div style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: clamp(80px, 10vw, 144px) 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px clamp(48px, 7vw, 104px)">
+<img src="/ginger_portrait.jpg" alt="Ginger Lin 林逸蓁" loading="lazy" style="display: block; flex: 1 1 300px; min-width: 0; max-width: 440px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%">
+<div style="flex: 1 1 400px; min-width: 0">
+<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em">關於 Ginger</h2>
+<p style="margin-top: 28px">在台灣大型集團擔任經營層幕僚<span class="nw">超過 20 年，</span>歷任董事長特助、經營企劃主管與企業內部講師，<span class="nw">長期站在</span><span class="nw">老闆與工作者之間。</span></p>
+<p style="margin-top: 20px">我看見企業如何評估人才、配置資源，也看見許多人很努力，卻沒能把經驗變成持續創造價值的資產。</p>
+<p style="margin-top: 20px">所以我自己先做一遍：把經驗寫成書、做成 AI 工具，這是 Builder；<span class="nw">向決策者提案、</span><span class="nw">利用假日在市場上實戰，</span>這是 Seller。</p>
+<p style="margin-top: 20px">現在，我陪個人和企業，<span class="nw">把這兩種能力練起來。</span></p>
+</div>
+</div>
+<div style="margin-top: clamp(64px, 8vw, 112px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 64px clamp(32px, 5vw, 64px)">
+<div>
+<h3 style="font-size: 32px; line-height: 1.4; letter-spacing: 0.01em; color: #6B1A28">Builder</h3>
+<p style="padding-bottom: 20px; border-bottom: 1px solid #6B1A28; color: #4A3B35">把價值系統化</p>
+<ul style="margin-top: 28px; display: flex; flex-direction: column; gap: 28px">
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span style="margin-left: -0.5em; display: inline-block">《把資歷變資產》作者</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">把經驗轉成框架與方法</span></p></li>
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>NLP 專業執行師</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">採用複製卓越策略，</span><span class="nw">拆解頂尖菁英的判斷</span></p></li>
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>獨家 AI 幕僚與菁英心法數據庫</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">把頂尖的內隱知識與判斷，</span><span class="nw">轉化成能複製與傳承的</span><span class="nw">&nbsp;AI 對練工具</span></p></li>
+</ul>
+</div>
+<div>
+<h3 style="font-size: 32px; line-height: 1.4; letter-spacing: 0.01em; color: #8A4B2A">Seller</h3>
+<p style="padding-bottom: 20px; border-bottom: 1px solid #8A4B2A; color: #4A3B35">讓價值被買單</p>
+<ul style="margin-top: 28px; display: flex; flex-direction: column; gap: 28px">
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>高單價成交教練（師承 Dan Lok）</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">把價值說清楚，</span><span class="nw">成交不必靠降價</span></p></li>
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>20+ 年企業經營層幕僚</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">理解決策者在乎什麼，</span><span class="nw">用人與提案都對準重點</span></p></li>
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>15+ 年企業內訓講師</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">熟悉企業教育訓練的痛點</span><span class="nw">與各階主管的難處，</span><span class="nw">讓訓練不再只是下課就結束</span></p></li>
+</ul>
+</div>
+<div>
+<h3 style="font-size: 32px; line-height: 1.4; letter-spacing: 0.01em; color: #2A211E">人才發展</h3>
+<p style="padding-bottom: 20px; border-bottom: 1px solid #2A211E; color: #4A3B35">對接職務與產業</p>
+<ul style="margin-top: 28px; display: flex; flex-direction: column; gap: 28px">
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>GPHR 全球人力資源管理師</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">以國際人才配置的框架，</span><span class="nw">對接企業發展與人才特質</span></p></li>
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>勞動部就業服務乙級技術士</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">兼顧勞動規範與個人發展，</span><span class="nw">讓企業與人才的選擇更加安心</span></p></li>
+<li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>104 人力銀行 Giver 職涯志工</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">善於傾聽工作者的真實想法，</span><span class="nw">更能同步考量</span><span class="nw">企業與工作者的角度立場</span></p></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
 
-  <!-- 合作 -->
-  <section id="work" class="alt eyebrow-free">
-    <div class="wrap">
-      <h2>一起把資歷變成資產</h2>
-      <div class="paths">
-        <div>
-          <h3>給個人</h3>
-          <p>一日工作坊，盤點你已經累積的職涯資產，完成一份回到工作崗位就能執行的 90 日行動計畫。</p>
-          <a class="btn btn-text" href="https://workshop.elites888.com/">了解一日工作坊</a>
-        </div>
-        <div>
-          <h3>給企業與社團</h3>
-          <p>培養持續創造價值的資產型人才。</p>
-          <a class="btn btn-text" href="https://speech.elites888.com/">演講與內訓邀約</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="book" style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: clamp(80px, 10vw, 152px) 24px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 56px clamp(48px, 7vw, 104px)">
+<div style="flex: 1 1 300px; min-width: 0; display: flex; justify-content: center">
+<img src="/book-cover.webp" alt="《把資歷變資產》書封" loading="lazy" style="display: block; width: 100%; max-width: 380px; height: auto">
+</div>
+<div style="flex: 1 1 440px; min-width: 0">
+<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em; margin-left: -0.45em">《把資歷變資產》</h2>
+<p style="margin-top: 20px; font-size: 20px; line-height: 1.9"><span class="nw">做過的事，是資歷；</span><br><span class="nw">能被持續運用、重新組合與放大，</span><span class="nw">才會成為資產。</span></p>
+<ul style="margin-top: 36px; display: flex; flex-direction: column; gap: 20px">
+<li><h3 style="font-size: 19px; line-height: 1.7; color: #6B1A28">Gauge 評估籌碼</h3><p style="font-size: 17px; line-height: 1.8; color: #5A4840"><span class="nw">經驗的價值，</span><span class="nw">不在於做過多少，</span><span class="nw">而在於現在還值多少。</span></p></li>
+<li><h3 style="font-size: 19px; line-height: 1.7; color: #6B1A28">Allocate 配置組合</h3><p style="font-size: 17px; line-height: 1.8; color: #5A4840"><span class="nw">資源的價值，</span><span class="nw">不在於擁有多少，</span><span class="nw">而在於能否配置出加乘效果。</span></p></li>
+<li><h3 style="font-size: 19px; line-height: 1.7; color: #6B1A28">Multiply 倍增估值</h3><p style="font-size: 17px; line-height: 1.8; color: #5A4840"><span class="nw">價值的倍增，</span><span class="nw">不在於用力推銷自己，</span><span class="nw">而在於讓對的人主動選擇你。</span></p></li>
+<li><h3 style="font-size: 19px; line-height: 1.7; color: #6B1A28">Expand 自動擴張</h3><p style="font-size: 17px; line-height: 1.8; color: #5A4840"><span class="nw">資產的擴張，</span><span class="nw">不在於一個人持續累積，</span><span class="nw">而在於帶動更多人共同創造。</span></p></li>
+</ul>
+<div style="margin-top: 36px; display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://www.books.com.tw/products/0011062930" style="padding: 7px 21px; background: #6B1A28; color: #F7EFE8; text-decoration: none">博客來</a>
+<a href="https://www.eslite.com/product/10012013192683223251008" style="padding: 7px 21px; background: #6B1A28; color: #F7EFE8; text-decoration: none">誠品</a>
+<a href="https://www.momoshop.com.tw/product/15681273" style="padding: 7px 21px; background: #6B1A28; color: #F7EFE8; text-decoration: none">momo</a>
+</div>
+<p style="margin-top: 28px; font-size: 16px; line-height: 1.9; color: #5A4840"><span class="nw">感謝各界推薦與讀者支持。</span><span class="nw">2026/9/19 上市後：</span><br><span class="nw">博客來即時榜第 24 名、</span><span class="nw">全站暢銷第 63 名</span><br>博客來、誠品新書榜前 20 名<br>momo 組織管理熱銷榜第 5 名</p>
+</div>
+</div>
+<h3 style="margin-top: clamp(72px, 9vw, 128px); text-align: center; font-size: 24px; line-height: 1.7; letter-spacing: 0.08em"><span class="nw">感謝企業領袖</span><span class="nw">與跨界專家共同推薦</span></h3>
+<ul style="margin-top: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr)); gap: 28px 48px; font-size: 16px; line-height: 1.8; color: #5A4840">
+<li><span style="font-size: 19px; color: #2A211E">蘇一仲</span><br>和泰興業股份有限公司會長</li>
+<li><span style="font-size: 19px; color: #2A211E">Dan Lok 駱鋒</span><br>華裔全球商業策略家，Dragon 100 創始人</li>
+<li><span style="font-size: 19px; color: #2A211E">林修禾</span><br>美股價值投資 BOS 巴菲特線上學院創辦人</li>
+<li><span style="font-size: 19px; color: #2A211E">何飛鵬</span><br>城邦出版集團創辦人</li>
+<li><span style="font-size: 19px; color: #2A211E">林明樟（MJ）</span><br>連續創業家暨兩岸三地上市公司指名度最高的頂尖財報職業講師</li>
+<li><span style="font-size: 19px; color: #2A211E">郝旭烈（郝哥）</span><br>郝聲音 YT 播客主持人</li>
+<li><span style="font-size: 19px; color: #2A211E">老獅說 Lion</span><br>知名個人 IP 教練</li>
+<li><span style="font-size: 19px; color: #2A211E">陳欣怡</span><br>安馨傳誠家族辦公室總經理</li>
+<li><span style="font-size: 19px; color: #2A211E">Hogan Lee</span><br>華人 NLP 暨催眠推廣教育中心執行長與<span class="nw">首席講師</span></li>
+<li><span style="font-size: 19px; color: #2A211E">王國欽</span><br>臺灣師範大學運動休閒與餐旅管理研究所教授</li>
+<li><span style="font-size: 19px; color: #2A211E">孫弘岳</span><br>臺灣師範大學科技人資系教授、國際人力資源認證協會 IHRCI 榮譽董事</li>
+</ul>
+</section>
 
-  <!-- 免費資源 -->
-  <section id="resources" class="eyebrow-free">
-    <div class="wrap">
-      <h2>免費資源</h2>
-      <ul class="res">
-        <li><a href="https://check.elites888.com/"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="11" width="36" height="26" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M7 13l17 13 17-13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span class="name">3 分鐘測試</span><span class="desc"><span class="nw">你的資歷，</span><span class="nw">變成資產了嗎？</span><br><span class="nw">送完整分析報告</span><span class="nw">＋AI 健檢指令</span></span><span class="go">開始測試 →</span></a></li>
-        <li><a href="https://www.youtube.com/@gingerlin8568"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="11" width="40" height="27" rx="8" fill="currentColor"/><path d="M20 18v13l11-6.5z" fill="#111"/></svg></span><span class="name">YouTube</span><span class="desc">職場觀點與來賓對談</span><span class="go">觀看 →</span></a></li>
-        <li><a href="https://open.spotify.com/show/7EKQQERlSVzEewlJ3zWlLt"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="currentColor"/><path d="M14 19c7-2.5 14-2 20.5 1.5M15 25c5.5-2 11.5-1.5 17 1.3M16.5 30.5c4.5-1.4 9-1.1 13.3 1" fill="none" stroke="#111" stroke-width="2.6" stroke-linecap="round"/></svg></span><span class="name">Podcast</span><span class="desc">通勤也能聽的職場觀察</span><span class="go">收聽 →</span></a></li>
-        <li><a href="https://line.me/R/ti/p/@elites888"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="4" width="40" height="40" rx="10" fill="currentColor"/><path d="M24 12c-8.3 0-15 5.3-15 11.9 0 5.9 5.3 10.8 12.5 11.7.5.1 1.2.3 1.3.8.1.4.1 1 0 1.4l-.2 1.3c-.1.4-.3 1.5 1.3.8 1.6-.7 8.7-5.1 11.8-8.8 2.2-2.4 3.3-4.8 3.3-7.2C39 17.3 32.3 12 24 12z" fill="#111"/></svg></span><span class="name">LINE 官方帳號</span><span class="desc">活動與課程第一手消息</span><span class="go">加入 →</span></a></li>
-        <li><a href="https://freeresources.elites888.com/"><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="11" y="5" width="26" height="38" rx="4" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="16" y="10" width="16" height="8" rx="1.5" fill="currentColor"/><g fill="currentColor"><circle cx="18" cy="25" r="2"/><circle cx="24" cy="25" r="2"/><circle cx="30" cy="25" r="2"/><circle cx="18" cy="31" r="2"/><circle cx="24" cy="31" r="2"/><circle cx="30" cy="31" r="2"/><circle cx="18" cy="37" r="2"/><circle cx="24" cy="37" r="2"/><circle cx="30" cy="37" r="2"/></g></svg></span><span class="name">更多資源</span><span class="desc"><span class="nw">拖延症成本計算機</span><span class="nw">等實用工具</span></span><span class="go">前往 →</span></a></li>
-      </ul>
-    </div>
-  </section>
+<section id="trends" style="background: #2A1216; color: #F1E9E2">
+<div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(80px, 9vw, 136px) 24px">
+<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.7; letter-spacing: 0.06em"><span class="nw">AI 時代，你需要的</span><span class="nw">不是跟著趨勢學 AI，</span><br><span class="nw">而是學會把資歷</span><span class="nw">變資產的策略。</span></h2>
+<ul id="tr-list" style="margin-top: clamp(40px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 48px 40px">
+<li><a href="/trends/builder-seller.html" style="display: block; color: #F1E9E2; text-decoration: none"><img src="/trends/img/cover-i.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">AI 時代，</span><span class="nw">組織只會搶兩種人</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #D3BFB3"><span class="nw">Cloudflare 營收創新高，</span><span class="nw">卻裁掉兩成人力。</span><span class="nw">你的資歷，</span><span class="nw">又在往哪一邊累積？</span></p></a></li>
+<li><a href="/trends/japan-work.html" style="display: block; color: #F1E9E2; text-decoration: none"><img src="/trends/img/cover-j.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">一人公司越來越多，</span><span class="nw">競爭更激烈</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #D3BFB3"><span class="nw">當一人公司變多，</span><span class="nw">市場的辨識度就會降低，</span><span class="nw">台灣可以借鏡什麼？</span></p></a></li>
+<li><a href="/trends/frame-update.html" style="display: block; color: #F1E9E2; text-decoration: none"><img src="/trends/img/cover-l.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">iOS 都會固定更新，</span><span class="nw">你的認知框架呢？</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #D3BFB3"><span class="nw">我曾對大健康產業有很深的成見，</span><span class="nw">直到我做了這些事，</span><span class="nw">才發現我的看法還停在十年前。</span></p></a></li>
+</ul>
+<a href="/trends/" style="display: inline-block; margin-top: 48px; padding: 6px 0; color: #E3C68E; text-underline-offset: 8px">看所有觀察</a>
+</div>
+</section>
 
-</main>
+<section id="resources" style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: clamp(80px, 10vw, 144px) 24px; display: flex; flex-wrap: wrap; gap: 40px clamp(48px, 9vw, 136px)">
+<h2 style="flex: 1 1 220px; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.08em">免費資源</h2>
+<ul style="flex: 3 1 480px; min-width: 0">
+<li style="border-top: 1px solid #C9B3A4"><a href="https://check.elites888.com/" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 18px 0; text-decoration: none"><span style="font-size: 20px">資歷資產測試</span><span style="font-size: 17px; color: #5A4840">送完整分析報告</span></a></li>
+<li style="border-top: 1px solid #C9B3A4"><a href="https://the-socialite-academy.kit.com/7b8ae564bd" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 18px 0; text-decoration: none"><span style="font-size: 20px">幕僚隨筆電子報</span><span style="font-size: 17px; color: #5A4840"><span class="nw">經營幕僚的觀察，</span><span class="nw">訂閱加贈</span><span class="nw">《七大職涯資產健檢AI指令 體驗版》</span></span></a></li>
+<li style="border-top: 1px solid #C9B3A4"><a href="https://www.youtube.com/@gingerlin8568" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 18px 0; text-decoration: none"><span style="font-size: 20px">YouTube</span><span style="font-size: 17px; color: #5A4840">職場觀點與來賓對談</span></a></li>
+<li style="border-top: 1px solid #C9B3A4"><a href="https://open.spotify.com/show/7EKQQERlSVzEewlJ3zWlLt" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 18px 0; text-decoration: none"><span style="font-size: 20px">Podcast</span><span style="font-size: 17px; color: #5A4840">通勤也能聽的職場觀察</span></a></li>
+<li style="border-top: 1px solid #C9B3A4"><a href="https://line.me/R/ti/p/@elites888" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 18px 0; text-decoration: none"><span style="font-size: 20px">LINE 官方帳號</span><span style="font-size: 17px; color: #5A4840">活動與課程第一手消息</span></a></li>
+<li style="border-top: 1px solid #C9B3A4; border-bottom: 1px solid #C9B3A4"><a href="https://freeresources.elites888.com/" style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 32px; padding: 18px 0; text-decoration: none"><span style="font-size: 20px">實用小工具</span><span style="font-size: 17px; color: #5A4840"><span class="nw">把你看不到的拖延成本，</span><span class="nw">換算成金額</span></span></a></li>
+</ul>
+</section>
 
-<footer>
-  <div class="wrap foot">
-    <span>© 2026 Ginger Lin 林逸蓁</span>
-    <span>LINE：@elites888</span>
-  </div>
-  <div class="wrap company">本網站及「職感菁英學院」品牌由<span class="nw">職感設計顧問有限公司經營。</span></div>
+<footer style="background: #E6D9CD; color: #4A3B35; font-size: 16px; line-height: 1.9">
+<div style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: 48px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 48px">
+<p>© 2026 Ginger Lin 林逸蓁<br>LINE：@elites888</p>
+<p><span class="nw">本網站及「職感菁英學院」品牌</span><span class="nw">由職感設計顧問有限公司經營。</span></p>
+</div>
 </footer>
-
+</div>
+<script>
+(function(){
+  /* 手機選單：點選後收合 */
+  var m=document.querySelector('details.menu');
+  if(m)m.addEventListener('click',function(e){if(e.target.tagName==='A')m.open=false});
+  /* AI 職場趨勢：文章清單在 /trends/articles.json，首頁自動顯示最新 3 篇 */
+  var list=document.getElementById('tr-list'); if(!list||!window.fetch) return;
+  var tpl=list.querySelector('li');
+  function parts(el,t,re){el.textContent='';(t.match(re)||[t]).forEach(function(p){if(p.length<=18){var s=document.createElement('span');s.className='nw';s.textContent=p;el.appendChild(s)}else el.appendChild(document.createTextNode(p))})}
+  fetch('/trends/articles.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(a){
+    if(!a||!a.length) return;
+    var out=a.slice(-3).map(function(x){
+      var li=tpl.cloneNode(true),img=li.querySelector('img');
+      li.querySelector('a').setAttribute('href',x.url);
+      if(x.img)img.src=x.img;else img.remove();
+      parts(li.querySelector('h3'),x.title,/[^，]+，?/g);
+      parts(li.querySelector('p'),x.summary,/[^，。？]+[，。？]?/g);
+      return li});
+    list.replaceChildren.apply(list,out);
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
