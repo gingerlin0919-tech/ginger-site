@@ -21,6 +21,9 @@ p,li{text-wrap:pretty;list-style:none}
 .en::before{content:"11981   419 488 71   591 718 9181419   7127321 893   9168   51 718   888  ";white-space:pre;font-size:10px;letter-spacing:0;color:rgba(250,251,253,.3)}
 @media (max-width:430px){.en{right:20px}.en::before{font-size:8.5px}}
 .menu{display:none}
+.ab{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);grid-template-rows:1fr auto auto 1fr;column-gap:clamp(48px,7vw,104px)}
+.ab>img{grid-column:1;grid-row:1/-1}.ab>h2{grid-column:2;grid-row:2;margin-bottom:28px}.ab>.abt{grid-column:2;grid-row:3}
+@media (max-width:820px){.ab{display:block}.ab>h2{margin-bottom:24px}.ab>.abt{margin-top:36px}}
 summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
 @media (max-width:820px){.nav{display:none!important}.menu{display:block}}
 @media (max-width:580px){.sep{display:none}}
@@ -151,13 +154,13 @@ html{scroll-behavior:smooth}
 
 <section id="about" style="background: #E6D9CD">
 <div style="box-sizing: border-box; max-width: 1128px; margin: 0 auto; padding: clamp(80px, 10vw, 144px) 24px">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px clamp(48px, 7vw, 104px)">
-<img src="/ginger_portrait.jpg" alt="Ginger Lin 林逸蓁" loading="lazy" style="display: block; flex: 1 1 300px; min-width: 0; max-width: 440px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%">
-<div style="flex: 1 1 400px; min-width: 0">
+<div class="ab">
 <h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.6; letter-spacing: 0.06em">關於 Ginger</h2>
-<p style="margin-top: 28px">在台灣大型集團擔任經營層幕僚<span class="nw">超過 20 年，</span>歷任董事長特助、經營企劃主管與企業內部講師，<span class="nw">長期站在</span><span class="nw">老闆與工作者之間。</span></p>
+<img src="/ginger_portrait.jpg" alt="Ginger Lin 林逸蓁" loading="lazy" style="display: block; max-width: 440px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%">
+<div class="abt">
+<p>在台灣大型集團擔任經營層幕僚<span class="nw">超過 20 年，</span>歷任董事長特助、經營企劃主管與企業內部講師，<span class="nw">長期站在老闆與工作者之間。</span></p>
 <p style="margin-top: 20px">我看見企業如何評估人才、配置資源，也看見許多人很努力，卻沒能把經驗變成持續創造價值的資產。</p>
-<p style="margin-top: 20px">所以我自己先做一遍：把經驗寫成書、做成 AI 工具，這是 Builder；向決策者提案、<span class="nw">利用假日</span>在市場上實戰，這是 Seller。</p>
+<p style="margin-top: 20px">所以我自己先做一遍：<span class="nw">把經驗寫成書、</span><span class="nw">做成 AI 工具，</span><span class="nw">這是 Builder；</span><span class="nw">向決策者提案、</span><span class="nw">利用假日</span><span class="nw">在市場上實戰，</span><span class="nw">這是 Seller。</span></p>
 <p style="margin-top: 20px">現在，我陪個人和企業，<span class="nw">把這兩種能力練起來。</span></p>
 </div>
 </div>
@@ -181,8 +184,8 @@ html{scroll-behavior:smooth}
 </ul>
 </div>
 <div>
-<h3 style="font-size: 32px; line-height: 1.4; letter-spacing: 0.01em; color: #2A211E">人才發展</h3>
-<p style="padding-bottom: 20px; border-bottom: 1px solid #2A211E; color: #4A3B35">對接職務與產業</p>
+<h3 style="font-size: 32px; line-height: 1.4; letter-spacing: 0.01em; color: #6B1A28">人才發展</h3>
+<p style="padding-bottom: 20px; border-bottom: 1px solid #6B1A28; color: #4A3B35">對接職務與產業</p>
 <ul style="margin-top: 28px; display: flex; flex-direction: column; gap: 28px">
 <li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>GPHR<span style="font-size: 0.7em; vertical-align: 0.3em; line-height: 0">®</span> 全球人力資源管理師</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">以國際人才配置的框架，</span><span class="nw">對接企業發展與人才特質</span></p></li>
 <li><h4 style="margin: 0; font-size: 19px; font-weight: 700; line-height: 1.7; letter-spacing: 0.01em"><span>勞動部就業服務乙級技術士</span></h4><p style="font-size: 17px; line-height: 1.8; letter-spacing: 0.02em; color: #4A3B35"><span class="nw">兼顧勞動規範與個人發展，</span><span class="nw">讓企業與人才的選擇更加安心</span></p></li>
@@ -233,7 +236,7 @@ html{scroll-behavior:smooth}
 
 <section id="trends" style="background: #2A1216; color: #F1E9E2">
 <div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(80px, 9vw, 136px) 24px">
-<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.7; letter-spacing: 0.06em"><span class="nw">AI 時代，你需要的</span><span class="nw">不是跟著趨勢學 AI，</span><br><span class="nw">而是學會把資歷</span><span class="nw">變資產的策略。</span></h2>
+<h2 style="font-size: clamp(25px, 2.6vw, 38px); line-height: 1.7; letter-spacing: 0.06em"><span class="nw">AI 時代，你需要的</span><span class="nw">不是跟著趨勢學 AI，</span><br><span class="nw">而是學會</span><span class="nw">把資歷變資產的策略。</span></h2>
 <ul id="tr-list" style="margin-top: clamp(40px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 48px 40px">
 <li><a href="/trends/builder-seller.html" style="display: block; color: #F1E9E2; text-decoration: none"><img src="/trends/img/cover-i.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">AI 時代，</span><span class="nw">組織只會搶兩種人</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #D3BFB3"><span class="nw">Cloudflare 營收創新高，</span><span class="nw">卻裁掉兩成人力。</span><span class="nw">你的資歷，</span><span class="nw">又在往哪一邊累積？</span></p></a></li>
 <li><a href="/trends/japan-work.html" style="display: block; color: #F1E9E2; text-decoration: none"><img src="/trends/img/cover-j.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">一人公司越來越多，</span><span class="nw">競爭更激烈</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #D3BFB3"><span class="nw">當一人公司變多，</span><span class="nw">市場的辨識度就會降低，</span><span class="nw">台灣可以借鏡什麼？</span></p></a></li>
