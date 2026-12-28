@@ -259,9 +259,9 @@ html{scroll-behavior:smooth}
 <div style="box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: clamp(80px, 9vw, 136px) 24px">
 <h2 style="color: #8A5427; font-size: clamp(25px, 2.6vw, 38px); line-height: 1.7; letter-spacing: 0.06em"><span class="nw">AI 時代，你需要的</span><span class="nw">不是跟著趨勢學 AI，</span><br><span class="nw">而是學會</span><span class="nw">把資歷變資產的策略。</span></h2>
 <ul id="tr-list" style="margin-top: clamp(40px, 5vw, 72px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 48px 40px">
+<li><a href="/trends/experience-transfer.html" style="display: block; color: #2B211C; text-decoration: none"><img src="/trends/img/cover-a.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">資深的人，</span><span class="nw">為什麼最說不清楚自己會什麼？</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #2B211C">我針對 30 位企業 HR 主管與 HRBP，<span class="nw">調查他們最煩惱的人才議題。</span><span class="nw">經驗傳承卡住的地方，</span><span class="nw">往往不是不願意教。</span></p></a></li>
 <li><a href="/trends/builder-seller.html" style="display: block; color: #2B211C; text-decoration: none"><img src="/trends/img/cover-i.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">AI 時代，</span><span class="nw">組織只會搶兩種人</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #2B211C"><span class="nw">Cloudflare 營收創新高，</span><span class="nw">卻裁掉兩成人力。</span><span class="nw">你的資歷，</span><span class="nw">又在往哪一邊累積？</span></p></a></li>
 <li><a href="/trends/japan-work.html" style="display: block; color: #2B211C; text-decoration: none"><img src="/trends/img/cover-j.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">一人公司越來越多，</span><span class="nw">競爭更激烈</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #2B211C"><span class="nw">當一人公司變多，</span><span class="nw">市場的辨識度就會降低，</span><span class="nw">台灣可以借鏡什麼？</span></p></a></li>
-<li><a href="/trends/frame-update.html" style="display: block; color: #2B211C; text-decoration: none"><img src="/trends/img/cover-l.jpg" alt="" loading="lazy" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover"><h3 style="margin-top: 24px; font-size: 21px; line-height: 1.7"><span class="nw">iOS 都會固定更新，</span><span class="nw">你的認知框架呢？</span></h3><p style="margin-top: 8px; font-size: 17px; line-height: 1.9; color: #2B211C"><span class="nw">我曾對大健康產業有很深的成見，</span><span class="nw">直到我做了這些事，</span><span class="nw">才發現我的看法還停在十年前。</span></p></a></li>
 </ul>
 <a href="/trends/" style="display: inline-block; margin-top: 48px; padding: 6px 0; color: #8A5427; text-underline-offset: 8px">看所有觀察</a>
 </div>
@@ -296,7 +296,7 @@ html{scroll-behavior:smooth}
   function parts(el,t,re){el.textContent='';(t.match(re)||[t]).forEach(function(p){if(p.length<=18){var s=document.createElement('span');s.className='nw';s.textContent=p;el.appendChild(s)}else el.appendChild(document.createTextNode(p))})}
   fetch('/trends/articles.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(a){
     if(!a||!a.length) return;
-    var out=a.slice(-3).map(function(x){
+    var out=a.slice().sort(function(p,q){return p.date<q.date?1:p.date>q.date?-1:0}).slice(0,3).map(function(x){
       var li=tpl.cloneNode(true),img=li.querySelector('img');
       li.querySelector('a').setAttribute('href',x.url);
       if(x.img)img.src=x.img;else img.remove();
