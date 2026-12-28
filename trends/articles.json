@@ -1,26 +1,34 @@
 [
  {
-  "url": "/trends/builder-seller.html",
-  "label": "幕僚觀察 01",
-  "date": "2026.12",
-  "title": "AI 時代，組織只會搶兩種人",
-  "summary": "Cloudflare 營收創新高，卻裁掉兩成人力。AI 時代，組織真正搶的是哪兩種人？你的資歷，又在往哪一邊累積？",
-  "img": "/trends/img/cover-i.jpg"
+  "url": "/trends/frame-update.html",
+  "label": "幕僚觀察 03",
+  "date": "2026.12.08",
+  "title": "iOS 都會固定更新，你的認知框架呢？",
+  "summary": "我曾對大健康產業有很深的成見，直到我做了這些事，才發現我的看法還停在十年前。",
+  "img": "/trends/img/cover-l.jpg"
  },
  {
   "url": "/trends/japan-work.html",
   "label": "幕僚觀察 02",
-  "date": "2026.12",
+  "date": "2026.12.15",
   "title": "一人公司越來越多，競爭更激烈",
   "summary": "日本非正規雇用、副業與自由工作者一路增加。當一人公司變多，市場的辨識度就會降低，台灣可以借鏡什麼？",
   "img": "/trends/img/cover-j.jpg"
  },
  {
-  "url": "/trends/frame-update.html",
-  "label": "幕僚觀察 03",
-  "date": "2026.12",
-  "title": "iOS 都會固定更新，你的認知框架呢？",
-  "summary": "我曾對大健康產業有很深的成見，直到我做了這些事，才發現我的看法還停在十年前。",
-  "img": "/trends/img/cover-l.jpg"
+  "url": "/trends/builder-seller.html",
+  "label": "幕僚觀察 01",
+  "date": "2026.12.22",
+  "title": "AI 時代，組織只會搶兩種人",
+  "summary": "Cloudflare 營收創新高，卻裁掉兩成人力。AI 時代，組織真正搶的是哪兩種人？你的資歷，又在往哪一邊累積？",
+  "img": "/trends/img/cover-i.jpg"
+ },
+ {
+  "url": "/trends/experience-transfer.html",
+  "label": "幕僚觀察 04",
+  "date": "2026.12.29",
+  "title": "資深的人，為什麼最說不清楚自己會什麼？",
+  "summary": "我針對 30 位企業 HR 主管與 HRBP，調查他們最煩惱的人才議題。經驗傳承卡住的地方，往往不是不願意教。",
+  "img": "/trends/img/cover-a.jpg"
  }
 ]
